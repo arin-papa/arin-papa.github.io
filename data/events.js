@@ -1,6 +1,6 @@
 /*!
  * 아린아빠 혜택노트 — 목록 데이터
- * 최종 확인일: 2026-11-28 (대한민국 기준) / 무료혜택 42건 · 육아템 18종
+ * 최종 확인일: 2026-11-29 (대한민국 기준) / 무료혜택 52건 · 육아템 18종
  *
  * 원칙
  *  - 참가비·제품비·배송비를 신청자가 부담하지 않는 항목만 담습니다.
@@ -14,7 +14,7 @@
   "use strict";
 
   var DATA = {
-    updatedAt: "2026-11-28",
+    updatedAt: "2026-11-29",
 
     categories: [
       { id: "all", label: "전체" },
@@ -25,6 +25,176 @@
     ],
 
     events: [
+      {
+        id: "survey-kca-media-quiz",
+        cat: "survey",
+        title: "《미디어 이슈&트렌드》 76호 독자 퀴즈 이벤트",
+        host: "한국방송통신전파진흥원(KCA)",
+        benefit: "메가MGC커피 아메리카노 (정답자 중 100명 추첨)",
+        condition: "네이버폼에 퀴즈 정답과 이름·연락처만 입력. 로그인·본인인증 없음. 뉴스레터 구독은 선택(미동의 가능). 0원",
+        deadline: "2026-11-29",
+        announce: "2026-12월 (개별 문자 발송)",
+        url: "https://form.naver.com/response/LMhcJRk3nd6",
+        urlLabel: "퀴즈 응모",
+        source: "KCA 웹진 76호 이벤트 페이지(kca.kr/Media_Issue_Trend/vol76) · 네이버폼 직접 확인(2026-11-29 제출)",
+        checked: "2026-11-29",
+        verified: true,
+        posted: "2026-11-29",
+        tip: "이번 호 이슈리포트 주제가 힌트입니다. 정답은 '버티컬 AI'처럼 리포트 대주제와 연결된 단어라, 이벤트 페이지의 웹진을 한 번 훑으면 바로 맞힐 수 있습니다."
+      },
+      {
+        id: "survey-garak-info",
+        cat: "survey",
+        title: "2026년 유통정보 홈페이지 이용자 만족도 조사",
+        host: "서울시농수산식품공사",
+        benefit: "서울사랑상품권 5,000원 상당 (400명 추첨)",
+        condition: "구글폼 설문 7쪽 응답(약 3~8분). 로그인 없음. 경품이 서울 지역화폐라 서울 안에서 사용. 0원",
+        deadline: "2026-11-29",
+        announce: "2026년 12월 중 일괄 지급",
+        url: "https://forms.gle/q4TZ6TrNWWEijg2cA",
+        urlLabel: "설문 참여",
+        source: "공사 가락시장 유통정보 안내 · 구글폼 직접 확인(2026-11-29)",
+        checked: "2026-11-29",
+        verified: true,
+        posted: "2026-11-29",
+        tip: "400명을 뽑아 당첨 인원이 많은 편입니다. 이용 빈도 문항은 '연 1~2회'부터 시작하니, 처음 접하는 사람도 답할 수 있습니다."
+      },
+      {
+        id: "survey-sejong-edu-pr",
+        cat: "survey",
+        title: "2026년 하반기 세종교육 홍보 만족도 설문조사",
+        host: "세종특별자치시교육청",
+        benefit: "신세계상품권 5만원(3명) · 도미노피자 L+콜라(10명) · 컴포즈커피 아메리카노(100명)",
+        condition: "네이버폼 15쪽 응답(약 5분). 로그인·본인인증 없음, 전 국민 참여 가능. 0원",
+        deadline: "2026-12-02",
+        announce: "2026-12-09 (개별 연락)",
+        url: "https://form.naver.com/response/3xmDyb8CL5p",
+        urlLabel: "설문 참여",
+        source: "세종시교육청 이벤트 안내(naver.me/FM97d2E9) · 네이버폼 직접 확인(2026-11-29 제출)",
+        checked: "2026-11-29",
+        verified: true,
+        posted: "2026-11-29",
+        tip: "세종시 밖에 살아도 참여할 수 있습니다. 홍보물을 못 봤다고 답하면 관련 문항이 건너뛰어져 실제 응답은 10문항 남짓이고, 주관식 두 칸만 쓰면 끝납니다."
+      },
+      {
+        id: "survey-unikorea-nkp",
+        cat: "survey",
+        title: "2026년 북한정보포털 설문조사",
+        host: "통일부",
+        benefit: "모바일 상품권 (300명 추첨)",
+        condition: "북한정보포털 첫 화면 팝업에서 설문 응답(16문항, 약 3분). 로그인·본인인증 없음. 이름·휴대폰과 개인정보 동의 필요. 0원",
+        deadline: "2026-12-04",
+        announce: "2026-12-11 (개별 문자)",
+        url: "https://nkinfo.unikorea.go.kr/nkp/main/portalMain.do",
+        urlLabel: "포털 접속",
+        source: "북한정보포털 팝업 직접 확인(2026-11-29 제출)",
+        checked: "2026-11-29",
+        verified: true,
+        posted: "2026-11-29",
+        tip: "팝업을 닫았다면 새로고침하면 다시 뜹니다. 처음 방문이면 사용 기간 '3개월 미만', 방문 빈도 '처음 방문'을 고르면 되고, 300명을 뽑습니다."
+      },
+      {
+        id: "survey-kict-homepage",
+        cat: "survey",
+        title: "한국건설기술연구원 대표 홈페이지 이용자 만족도 조사",
+        host: "한국건설기술연구원(KICT)",
+        benefit: "투썸플레이스 아메리카노R 모바일 쿠폰 (100명 추첨)",
+        condition: "구글폼에 만족도 응답 후 휴대전화번호 입력. 로그인 없음. 0원",
+        deadline: "2026-11-30",
+        announce: "2026-12-07 (개별 안내)",
+        url: "https://docs.google.com/forms/d/e/1FAIpQLSfPkJsLURUiVGBKSwQ43w6-yhtTsLZGnqZxOLOfI9rBANm2Pw/viewform",
+        urlLabel: "설문 참여",
+        source: "KICT 공지사항(2026-11-16) · 구글폼 직접 확인(2026-11-29)",
+        checked: "2026-11-29",
+        verified: true,
+        posted: "2026-11-29",
+        tip: "문항이 적고 휴대폰 번호만 남기면 되는 구조입니다. 마감이 하루 남았으니 서두르는 편이 좋습니다."
+      },
+      {
+        id: "survey-mogef-youth-alba",
+        cat: "survey",
+        title: "성평등가족부 11월 이벤트 — 청소년 아르바이트 정책 퀴즈",
+        host: "성평등가족부",
+        benefit: "커피&제과 상품권 1만원(10명) · 제과 상품권 5천원(80명) = 총 90명",
+        condition: "이벤트 페이지에서 3문항 정답 선택 후 휴대전화번호 입력. 1인 1회. 자동입력방지 숫자 입력 필요. 0원",
+        deadline: "2026-11-30",
+        announce: "2026-12-04",
+        url: "https://www.mogef.go.kr/cp/ocp/cp_ocp_s001d.do",
+        urlLabel: "퀴즈 참여",
+        source: "성평등가족부 온라인 이벤트 페이지 직접 확인(2026-11-29)",
+        checked: "2026-11-29",
+        verified: true,
+        posted: "2026-11-29",
+        tip: "정답은 ① 2008년 이후 출생자 ② 노래방 ③ X. 페이지에 정답 해설이 함께 실려 있어 청소년 근로보호 내용을 읽고 풀 수 있습니다."
+      },
+      {
+        id: "survey-ccrs-1375",
+        cat: "survey",
+        title: "빚으로 답답할 때 1375 공익캠페인 (다음 × 신용회복위원회)",
+        host: "신용회복위원회 · 카카오",
+        benefit: "BHC 치킨세트·배민 3만원·BBQ 치킨세트(각 10명) + 컴포즈·이디야·투썸 아메리카노 450명 = 총 480명",
+        condition: "캠페인 페이지에서 3개 이벤트 중 원하는 것에 참여(화면을 따라 읽고 개인정보 입력). 이름·연락처만 필요. 0원",
+        deadline: "2026-11-30",
+        announce: "2026-12-04",
+        url: "https://campaign.daum-kg.net/healing1375/m/index.php",
+        urlLabel: "캠페인 참여",
+        source: "캠페인 페이지 직접 확인(2026-11-29)",
+        checked: "2026-11-29",
+        verified: true,
+        posted: "2026-11-29",
+        tip: "경품이 480명으로 많습니다. 화면을 드래그하거나 키패드로 번호를 눌러야 다음 단계로 넘어가는 구성이라, 모바일 화면에서 천천히 따라가면 됩니다."
+      },
+      {
+        id: "delivery-artua-shampoo",
+        cat: "delivery",
+        title: "[아르투아] 탈모 샴푸 0차 배송형 체험단",
+        host: "아르투아 (택배의여왕)",
+        benefit: "아르투아 탈모 샴푸 1개 (제품 무료·배송비 0원)",
+        condition: "택배의여왕 로그인 후 신청. 선정 시 네이버 블로그 리뷰(사진 15장·영상 1개·800자 이상·지정 키워드) 필수",
+        deadline: "2026-12-01",
+        announce: "2026-12-02 (발표 후 12/03~12/17 리뷰)",
+        url: "https://tqueens.net/taste/1670574",
+        urlLabel: "캠페인 보기",
+        source: "택배의여왕 캠페인 페이지 직접 확인(2026-11-29 신청 완료)",
+        checked: "2026-11-29",
+        verified: true,
+        posted: "2026-11-29",
+        tip: "신청 178명 / 10명 모집으로 경쟁이 높은 편입니다. 후기가 필수라 선정되면 제품과 사용 장면 촬영이 필요합니다."
+      },
+      {
+        id: "delivery-snackq-oat",
+        cat: "delivery",
+        title: "[스낵큐] 저당 귀리비스킷 배송형 체험단",
+        host: "스낵큐 (택배의여왕)",
+        benefit: "저당 귀리비스킷 356g 1개 (제품 무료·배송비 0원)",
+        condition: "택배의여왕 로그인 후 신청. 선정 시 네이버 블로그 리뷰(사진 15장·영상 1개·800자 이상·필수 키워드 '저당간식') 필수",
+        deadline: "2026-12-01",
+        announce: "2026-12-02 (발표 후 12/03~12/17 리뷰)",
+        url: "https://tqueens.net/taste/1646510",
+        urlLabel: "캠페인 보기",
+        source: "택배의여왕 캠페인 페이지 직접 확인(2026-11-29 신청 완료)",
+        checked: "2026-11-29",
+        verified: true,
+        posted: "2026-11-29",
+        tip: "개별 포장된 저당 간식이라 사무실·커피와 함께 먹는 장면을 담기 좋습니다. 신청 144명 / 10명 모집입니다."
+      },
+      {
+        id: "delivery-jobs-roach",
+        cat: "delivery",
+        title: "[잡스] 바퀴살충제 캐치맨 울트라에어로솔 배송형 체험단",
+        host: "잡스 (택배의여왕)",
+        benefit: "캐치맨 울트라에어로솔 500ml 1개 (제품 무료·배송비 0원)",
+        condition: "택배의여왕 로그인 후 신청. 선정 시 네이버 블로그 리뷰(사진 15장·영상 1개·800자 이상·배너·구매링크) 필수",
+        deadline: "2026-12-02",
+        announce: "2026-12-03 (발표 후 12/04~12/18 리뷰)",
+        url: "https://tqueens.net/taste/1658802",
+        urlLabel: "캠페인 보기",
+        source: "택배의여왕 캠페인 페이지 직접 확인(2026-11-29 신청 완료)",
+        checked: "2026-11-29",
+        verified: true,
+        posted: "2026-11-29",
+        tip: "집안 생활용품이라 촬영 부담이 적은 편입니다. 신청 86명 / 10명 모집으로 다른 캠페인보다 경쟁이 낮습니다."
+      },
       {
         id: "survey-incheon-airport-csr",
         cat: "survey",
