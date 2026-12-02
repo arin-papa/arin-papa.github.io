@@ -1,6 +1,6 @@
 /*!
  * 아린아빠 혜택노트 — 목록 데이터
- * 최종 확인일: 2026-12-01 (대한민국 기준) / 무료혜택 43건 · 육아템 18종
+ * 최종 확인일: 2026-12-02 (대한민국 기준) / 무료혜택 43건 · 육아템 18종
  *
  * 원칙
  *  - 참가비·제품비·배송비를 신청자가 부담하지 않는 항목만 담습니다.
@@ -14,7 +14,7 @@
   "use strict";
 
   var DATA = {
-    updatedAt: "2026-12-01",
+    updatedAt: "2026-12-02",
 
     categories: [
       { id: "all", label: "전체" },
@@ -25,6 +25,74 @@
     ],
 
     events: [
+{
+        id: "survey-robotland-3m",
+        cat: "survey",
+        title: "로봇랜드 3백만 번째 고객 감사 이벤트",
+        host: "로봇랜드 (경남 마산)",
+        benefit: "종일권 2매 (500명 추첨)",
+        condition: "네이버폼 6쪽 설문(약 3분). 로그인·본인인증 없음. 인스타 팔로우 없이 설문만 해도 자동 응모. 0원",
+        deadline: "2026-12-03T23:30",
+        announce: "2026-12-04 (개별 QR티켓·문자)",
+        url: "https://form.naver.com/response/JjrD6W0OeUR",
+        urlLabel: "설문 참여",
+        source: "로봇랜드 네이버폼 직접 확인(2026-12-02 제출 완료)",
+        checked: "2026-12-02",
+        verified: true,
+        posted: "2026-12-02",
+        tip: "경남 마산 로봇랜드 종일권 2매이고, 당첨 시 입장 기간은 12/5~12/13입니다. 거주지는 '기타'를 골라 지역을 적으면 되고, 축하 메시지 칸까지 채우면 당첨 확률이 올라갑니다."
+      },
+{
+        id: "survey-drought-portal",
+        cat: "survey",
+        title: "국가가뭄정보포털 사용자 만족도 조사 이벤트",
+        host: "국가가뭄정보포털",
+        benefit: "갤럭시 버즈4 프로·에어팟5·스타벅스 1만원 (103명 추첨)",
+        condition: "포털 설문 페이지에서 만족도 응답(약 3분). 0원",
+        deadline: "2026-12-09",
+        announce: "공고에 없음 (개별 안내)",
+        url: "https://www.drought.go.kr/menu/surv/satisfactionSurv.do",
+        urlLabel: "설문 참여",
+        source: "공유 목록(줍줍노트 2026-12-02) 기준 — 주관처 화면 미확인",
+        checked: "2026-12-02",
+        verified: false,
+        posted: "2026-12-02",
+        tip: "가뭄 정보를 실제로 찾아본 적이 없어도 '이용 경험 없음'으로 응답할 수 있는 구성입니다. 응모 전 화면에서 참여 조건과 경품을 한 번 확인하세요."
+      },
+{
+        id: "survey-css-homepage",
+        cat: "survey",
+        title: "2026 중앙사회서비스원 대표 홈페이지 이용자 만족도 조사",
+        host: "중앙사회서비스원",
+        benefit: "메가커피 아이스 아메리카노 (100명 추첨)",
+        condition: "네이버폼 설문 응답(약 3분). 로그인·본인인증 없음. 0원",
+        deadline: "2026-12-04",
+        announce: "공고에 없음 (개별 안내)",
+        url: "https://form.naver.com/response/437vkgwWY3G",
+        urlLabel: "설문 참여",
+        source: "공유 목록(줍줍노트 2026-12-02) 기준 — 폼 화면 미확인",
+        checked: "2026-12-02",
+        verified: false,
+        posted: "2026-12-02",
+        tip: "홈페이지를 처음 본 경우 방문 빈도는 '1회 미만'으로 골라도 응모할 수 있습니다."
+      },
+{
+        id: "survey-gwcf-cs",
+        cat: "survey",
+        title: "2026 강원문화재단 고객만족도 조사",
+        host: "강원문화재단",
+        benefit: "커피 쿠폰 (100명 추첨)",
+        condition: "구글폼 설문 응답(약 3분). 0원",
+        deadline: "2026-12-08",
+        announce: "공고에 없음 (개별 안내)",
+        url: "https://forms.gle/YoSjWPHdbXJTMw3k6",
+        urlLabel: "설문 참여",
+        source: "공유 목록(줍줍노트 2026-12-02) 기준 — 원문 미확인",
+        checked: "2026-12-02",
+        verified: false,
+        posted: "2026-12-02",
+        tip: "강원 지역 문화사업을 접해보지 않았어도 참여할 수 있는 만족도 조사형입니다."
+      },
 {
         id: "survey-sejong-edu-pr",
         cat: "survey",
@@ -58,40 +126,6 @@
         verified: true,
         posted: "2026-11-29",
         tip: "팝업을 닫았다면 새로고침하면 다시 뜹니다. 처음 방문이면 사용 기간 '3개월 미만', 방문 빈도 '처음 방문'을 고르면 되고, 300명을 뽑습니다."
-      },
-{
-        id: "delivery-artua-shampoo",
-        cat: "delivery",
-        title: "[아르투아] 탈모 샴푸 0차 배송형 체험단",
-        host: "아르투아 (택배의여왕)",
-        benefit: "아르투아 탈모 샴푸 1개 (제품 무료·배송비 0원)",
-        condition: "택배의여왕 로그인 후 신청. 선정 시 네이버 블로그 리뷰(사진 15장·영상 1개·800자 이상·지정 키워드) 필수",
-        deadline: "2026-12-01",
-        announce: "2026-12-02 (발표 후 12/03~12/17 리뷰)",
-        url: "https://tqueens.net/taste/1670574",
-        urlLabel: "캠페인 보기",
-        source: "택배의여왕 캠페인 페이지 직접 확인(2026-11-29 신청 완료)",
-        checked: "2026-11-29",
-        verified: true,
-        posted: "2026-11-29",
-        tip: "신청 178명 / 10명 모집으로 경쟁이 높은 편입니다. 후기가 필수라 선정되면 제품과 사용 장면 촬영이 필요합니다."
-      },
-{
-        id: "delivery-snackq-oat",
-        cat: "delivery",
-        title: "[스낵큐] 저당 귀리비스킷 배송형 체험단",
-        host: "스낵큐 (택배의여왕)",
-        benefit: "저당 귀리비스킷 356g 1개 (제품 무료·배송비 0원)",
-        condition: "택배의여왕 로그인 후 신청. 선정 시 네이버 블로그 리뷰(사진 15장·영상 1개·800자 이상·필수 키워드 '저당간식') 필수",
-        deadline: "2026-12-01",
-        announce: "2026-12-02 (발표 후 12/03~12/17 리뷰)",
-        url: "https://tqueens.net/taste/1646510",
-        urlLabel: "캠페인 보기",
-        source: "택배의여왕 캠페인 페이지 직접 확인(2026-11-29 신청 완료)",
-        checked: "2026-11-29",
-        verified: true,
-        posted: "2026-11-29",
-        tip: "개별 포장된 저당 간식이라 사무실·커피와 함께 먹는 장면을 담기 좋습니다. 신청 144명 / 10명 모집입니다."
       },
 {
         id: "delivery-jobs-roach",
@@ -525,41 +559,7 @@
         posted: "2026-11-20",
         tip: "수상작 시상이 아니라 참가자 100명 추첨이라 문구 완성도보다 참여 자체가 중요합니다. 명칭·슬로건과 복지사업 제안을 각 1건씩 넣을 수 있습니다."
       },
-      {
-        id: "survey-gwangsan-job-quiz",
-        cat: "survey",
-        title: "지속가능 일자리 시민참여 정책 퀴즈 이벤트",
-        host: "광주광역시 광산구",
-        benefit: "모바일 교환권 1만원 상당 (정답자 중 200명 추첨)",
-        condition: "네이버폼 퀴즈 5문항, 약 5분. 로그인·본인인증 없음, 누구나. 0원",
-        deadline: "2026-12-01",
-        announce: "공지에 없음 (개별 문자)",
-        url: "https://form.naver.com/response/COt9feO86SV",
-        urlLabel: "퀴즈 응모",
-        source: "광산구 이벤트 안내 · 네이버폼 직접 확인(2026-11-30 제출)",
-        checked: "2026-11-30",
-        verified: true,
-        posted: "2026-11-30",
-        tip: "정답은 ① 녹서 ② 사회임금 ③ 사회적 대화 ④ ②③ ⑤ ①②③④입니다. 제출 화면에 해설이 함께 나옵니다."
-      },
-      {
-        id: "survey-okcheon-tour-brand",
-        cat: "survey",
-        title: "옥천 관광브랜드 개발을 위한 의견 수렴 설문",
-        host: "충북 옥천군",
-        benefit: "아메리카노 1잔 교환권 (200명 추첨)",
-        condition: "네이버폼 설문 4문항, 약 4분. 로그인·본인인증 없음, 누구나. 0원",
-        deadline: "2026-12-01T23:30",
-        announce: "공지에 없음",
-        url: "https://form.naver.com/response/5rcc0UvbIhV",
-        urlLabel: "설문 참여",
-        source: "옥천군 문화관광 블로그(224491295647) · 네이버폼 직접 확인(2026-11-30 제출)",
-        checked: "2026-11-30",
-        verified: true,
-        posted: "2026-11-30",
-        tip: "부소담악·향수호수길·정지용 문학관처럼 옥천의 대표 자원을 고르면 설문이 자연스럽습니다. 200명을 뽑습니다."
-      },
-      {
+                  {
         id: "survey-yongsan-jachi-festa",
         cat: "survey",
         title: "2026 용산 자치이음 페스타 우승팀 맞히기",
