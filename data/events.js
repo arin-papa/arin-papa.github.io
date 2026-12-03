@@ -1,6 +1,6 @@
 /*!
  * 아린아빠 혜택노트 — 목록 데이터
- * 최종 확인일: 2026-12-02 (대한민국 기준) / 무료혜택 43건 · 육아템 18종
+ * 최종 확인일: 2026-12-03 (대한민국 기준) / 무료혜택 39건 · 육아템 18종
  *
  * 원칙
  *  - 참가비·제품비·배송비를 신청자가 부담하지 않는 항목만 담습니다.
@@ -14,7 +14,7 @@
   "use strict";
 
   var DATA = {
-    updatedAt: "2026-12-02",
+    updatedAt: "2026-12-03",
 
     categories: [
       { id: "all", label: "전체" },
@@ -25,6 +25,57 @@
     ],
 
     events: [
+{
+        id: "survey-foodtrace-quiz",
+        cat: "survey",
+        title: "식품이력 퀴즈 이벤트 '이력제품 찾아보자'",
+        host: "식품안전정보원 (식품이력추적관리)",
+        benefit: "아이스 아메리카노 모바일 쿠폰 (100명 추첨)",
+        condition: "네이버폼에 정답과 이름·휴대폰 번호 제출(약 1분). 로그인·본인인증 없음. 0원",
+        deadline: "2026-12-14",
+        announce: "2026-12-18 (개별 연락)",
+        url: "https://naver.me/F93CBfZg",
+        urlLabel: "설문 참여",
+        source: "식품안전정보원 공지(2026-12-01)와 네이버폼 직접 확인 · 2026-12-03 제출 완료",
+        checked: "2026-12-03",
+        verified: true,
+        posted: "2026-12-03",
+        tip: "정답은 ①번 948012220271031이고, 품목이 '체중조절용조제식'인 제품입니다. 번호가 길어 복사해 붙이는 편이 빠릅니다."
+      },
+{
+        id: "survey-mogef-homepage",
+        cat: "survey",
+        title: "2026년도 성평등가족부 대표 누리집 이용 만족도 조사",
+        host: "성평등가족부",
+        benefit: "커피·제과상품권 1만원 상당 (300명 추첨)",
+        condition: "구글폼 9문항(약 2분). 로그인·본인인증 없음. 누리집 방문객 누구나. 0원",
+        deadline: "2026-12-20",
+        announce: "2026-12-24",
+        url: "https://docs.google.com/forms/d/e/1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ/viewform",
+        urlLabel: "설문 참여",
+        source: "성평등가족부 온라인 이벤트 페이지(2026-11-27 게시)와 구글폼 직접 확인 · 2026-12-03 제출 완료",
+        checked: "2026-12-03",
+        verified: true,
+        posted: "2026-12-03",
+        tip: "개선 의견 주관식이 필수라 두세 문장을 적어야 제출됩니다. 이벤트 페이지의 '설문조사 참여하기' 버튼을 눌러도 같은 폼이 열립니다."
+      },
+{
+        id: "survey-koem-esg",
+        cat: "survey",
+        title: "2026 해양환경공단 ESG경영보고서 중대성평가 설문",
+        host: "해양환경공단",
+        benefit: "메가커피 기프티콘 (200명 추첨)",
+        condition: "설문 약 5~10분. 로그인 없음. 만 14세 이상. 사은품용 휴대폰 번호는 선택 입력. 0원",
+        deadline: "2026-12-04",
+        announce: "공고에 없음 (개별 안내)",
+        url: "https://ko.surveymonkey.com/r/FBVJMMZ",
+        urlLabel: "설문 참여",
+        source: "설문 첫 화면 직접 확인(2026-12-03 제출 완료) — 경품 200명은 공유 목록 기준",
+        checked: "2026-12-03",
+        verified: false,
+        posted: "2026-12-03",
+        tip: "이해관계자 유형에서 '기타'를 골라 '일반 국민'을 적으면 되고, 중요도 문항 25개 뒤에 관점별 50문항이 이어집니다. 시간 여유가 있을 때 하세요."
+      },
 {
         id: "survey-robotland-3m",
         cat: "survey",
@@ -94,23 +145,6 @@
         tip: "강원 지역 문화사업을 접해보지 않았어도 참여할 수 있는 만족도 조사형입니다."
       },
 {
-        id: "survey-sejong-edu-pr",
-        cat: "survey",
-        title: "2026년 하반기 세종교육 홍보 만족도 설문조사",
-        host: "세종특별자치시교육청",
-        benefit: "신세계상품권 5만원(3명) · 도미노피자 L+콜라(10명) · 컴포즈커피 아메리카노(100명)",
-        condition: "네이버폼 15쪽 응답(약 5분). 로그인·본인인증 없음, 전 국민 참여 가능. 0원",
-        deadline: "2026-12-02",
-        announce: "2026-12-09 (개별 연락)",
-        url: "https://form.naver.com/response/3xmDyb8CL5p",
-        urlLabel: "설문 참여",
-        source: "세종시교육청 이벤트 안내(naver.me/FM97d2E9) · 네이버폼 직접 확인(2026-11-29 제출)",
-        checked: "2026-11-29",
-        verified: true,
-        posted: "2026-11-29",
-        tip: "세종시 밖에 살아도 참여할 수 있습니다. 홍보물을 못 봤다고 답하면 관련 문항이 건너뛰어져 실제 응답은 10문항 남짓이고, 주관식 두 칸만 쓰면 끝납니다."
-      },
-{
         id: "survey-unikorea-nkp",
         cat: "survey",
         title: "2026년 북한정보포털 설문조사",
@@ -126,23 +160,6 @@
         verified: true,
         posted: "2026-11-29",
         tip: "팝업을 닫았다면 새로고침하면 다시 뜹니다. 처음 방문이면 사용 기간 '3개월 미만', 방문 빈도 '처음 방문'을 고르면 되고, 300명을 뽑습니다."
-      },
-{
-        id: "delivery-jobs-roach",
-        cat: "delivery",
-        title: "[잡스] 바퀴살충제 캐치맨 울트라에어로솔 배송형 체험단",
-        host: "잡스 (택배의여왕)",
-        benefit: "캐치맨 울트라에어로솔 500ml 1개 (제품 무료·배송비 0원)",
-        condition: "택배의여왕 로그인 후 신청. 선정 시 네이버 블로그 리뷰(사진 15장·영상 1개·800자 이상·배너·구매링크) 필수",
-        deadline: "2026-12-02",
-        announce: "2026-12-03 (발표 후 12/04~12/18 리뷰)",
-        url: "https://tqueens.net/taste/1658802",
-        urlLabel: "캠페인 보기",
-        source: "택배의여왕 캠페인 페이지 직접 확인(2026-11-29 신청 완료)",
-        checked: "2026-11-29",
-        verified: true,
-        posted: "2026-11-29",
-        tip: "집안 생활용품이라 촬영 부담이 적은 편입니다. 신청 86명 / 10명 모집으로 다른 캠페인보다 경쟁이 낮습니다."
       },
 {
         id: "survey-incheon-airport-csr",
@@ -352,57 +369,6 @@
         tip: "차전자피 식이섬유 건강기능식품입니다. 신청 40명 / 10명 모집이었고 리뷰에 섭취 후기를 담아야 합니다."
       },
 {
-        id: "delivery-banaba-tea",
-        cat: "delivery",
-        title: "[닥터엠 당N] 바나바잎차 30차 배송형 체험단",
-        host: "닥터엠 (택배의여왕)",
-        benefit: "바나바잎차 30포 1박스 (49,000원 상당)",
-        condition: "택배의여왕 로그인 후 신청. 선정 시 네이버 블로그 리뷰(사진 15장·영상 1개·800자 이상·지정 키워드) 필수. 제품비·배송비 0원",
-        deadline: "2026-12-02",
-        announce: "2026-12-03 (택배의여왕 발표·개별 안내)",
-        url: "https://tqueens.net/taste/1622571",
-        urlLabel: "캠페인 보기",
-        source: "택배의여왕 캠페인 페이지 직접 확인(2026-11-26)",
-        checked: "2026-11-26",
-        verified: true,
-        posted: "2026-11-26",
-        tip: "신청 71명 / 10명 모집인 배송형 캠페인입니다. 후기가 필수라 선정되면 제품 사진과 영상 촬영이 필요합니다."
-      },
-{
-        id: "delivery-busan-pigbread",
-        cat: "delivery",
-        title: "[해바라기식품] 부산황금복돼지빵 35차 배송형 체험단",
-        host: "해바라기식품 (택배의여왕)",
-        benefit: "부산황금복돼지빵 1박스(6개입)",
-        condition: "택배의여왕 로그인 후 신청. 선정 시 네이버 블로그 리뷰(사진 15장·영상 1개·800자 이상·지정 키워드) 필수. 제품비·배송비 0원",
-        deadline: "2026-12-02",
-        announce: "2026-12-03 (택배의여왕 발표·개별 안내)",
-        url: "https://tqueens.net/taste/1658350",
-        urlLabel: "캠페인 보기",
-        source: "택배의여왕 캠페인 페이지 직접 확인(2026-11-26)",
-        checked: "2026-11-26",
-        verified: true,
-        posted: "2026-11-26",
-        tip: "신청 26명 / 30명 모집으로 경쟁률이 낮은 편입니다. 제주 지역은 배송 불가입니다."
-      },
-{
-        id: "delivery-onbap-tteokgalbi",
-        cat: "delivery",
-        title: "[온밥엔] 떡갈비 13차 배송형 체험단",
-        host: "온밥엔 (택배의여왕)",
-        benefit: "떡갈비 500g 1팩 (순한맛·매콤한맛 중 랜덤)",
-        condition: "택배의여왕 로그인 후 신청. 선정 시 네이버 블로그 리뷰(사진 15장·영상 1개·800자 이상·지정 키워드) 필수. 제품비·배송비 0원",
-        deadline: "2026-12-02",
-        announce: "2026-12-03 (택배의여왕 발표·개별 안내)",
-        url: "https://tqueens.net/taste/1671608",
-        urlLabel: "캠페인 보기",
-        source: "택배의여왕 캠페인 페이지 직접 확인(2026-11-26)",
-        checked: "2026-11-26",
-        verified: true,
-        posted: "2026-11-26",
-        tip: "신청 56명 / 10명 모집입니다. 조리 사진과 아이 반찬으로 준 모습을 담는 미션이 있습니다."
-      },
-{
         id: "survey-seoulgrandpark-2026",
         cat: "survey",
         title: "2026 서울대공원 SNS 연말 결산 만족도 조사",
@@ -472,23 +438,6 @@
         tip: "400명을 뽑는 큰 추첨이지만 참여 대상이 대한노인회 회원·경로당 이용 어르신·소속 직원으로 한정돼 있습니다."
       },
 {
-        id: "survey-kostat-medical-quiz",
-        cat: "survey",
-        title: "의학 속 데이터 이야기 퀴즈 이벤트",
-        host: "국가데이터처·디지털에볼루션",
-        benefit: "네이버페이 5,000원 모바일 쿠폰 · 40명 추첨",
-        condition: "국가데이터처 유튜브 구독·영상 좋아요 + 영상 댓글로 퀴즈 정답과 시청 소감 작성. 0원",
-        deadline: "2026-12-02",
-        announce: "2026-12-09 (유튜브 커뮤니티·인스타그램·블로그)",
-        url: "https://youtu.be/vLcXqdzwsA4",
-        urlLabel: "영상 보기",
-        source: "국가데이터처 이벤트 공지(11/22 확인)",
-        checked: "2026-11-22",
-        verified: true,
-        posted: "2026-11-22",
-        tip: "정답은 영상 4분 53초부터 나오는 통계 이야기에 있습니다. 댓글은 반드시 유튜브 영상에 남겨야 하고, 공지 게시글 댓글로는 인정되지 않습니다."
-      },
-{
         id: "survey-pps-stats",
         cat: "survey",
         title: "조달사업통계 만족도·개선의견 설문",
@@ -523,24 +472,6 @@
         verified: true,
         posted: "2026-11-17",
         tip: "같은 기간 '시민생각'에 정책 아이디어를 올리면 편의점 상품권 1만원(50명) 이벤트에도 함께 응모됩니다."
-      },
-{
-        id: "survey-gwangyang-job",
-        cat: "survey",
-        title: "굿잡광양 서비스 만족도 조사",
-        host: "광양시",
-        benefit: "케이크 모바일 쿠폰 6,800원 상당 · 100명 추첨",
-        condition: "0원. 굿잡광양 누리집 온라인 설문 · 회원가입자 대상",
-        target: "굿잡광양 회원",
-        deadline: "2026-12-02",
-        announce: "발표 12-9 · 굿잡광양 공지사항",
-        url: "https://job.gwangyang.go.kr",
-        urlLabel: "굿잡광양 열기",
-        source: "광양시 보도자료(뉴스1·파이낸셜뉴스)",
-        checked: "2026-11-17",
-        verified: true,
-        posted: "2026-11-17",
-        tip: "무료 회원가입 후 구인정보를 한 번 검색하고 응답하면 됩니다."
       },
 {
         id: "contest-mohw-brand",
