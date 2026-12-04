@@ -1,6 +1,6 @@
 /*!
  * 아린아빠 혜택노트 — 목록 데이터
- * 최종 확인일: 2026-12-04 (대한민국 기준) / 무료혜택 43건 · 육아템 18종
+ * 최종 확인일: 2026-12-04 (대한민국 기준) / 무료혜택 47건 · 육아템 18종
  *
  * 원칙
  *  - 참가비·제품비·배송비를 신청자가 부담하지 않는 항목만 담습니다.
@@ -25,6 +25,74 @@
     ],
 
     events: [
+{
+        id: "campaign-sse-quiz",
+        cat: "survey",
+        title: "「쉽게 배우는 사회연대경제」 공익캠페인 3종 이벤트",
+        host: "행정안전부·다음",
+        benefit: "BBQ 황금올리브치킨 20명·도미노피자 20명·BHC 골드킹 20명·투썸 아메리카노 100명·이디야 100명·메가MGC 5천원 100명 = 총 360명",
+        condition: "능력고사 5문항·타입테스트·퍼즐 3가지가 각각 응모. 로그인 없이 이름·휴대전화만 입력. 0원",
+        deadline: "2026-12-20",
+        announce: "2026-12-24 11:00 (캠페인 페이지 공개)",
+        url: "https://campaign.daum-kg.net/2026sse/",
+        urlLabel: "캠페인 참여",
+        source: "캠페인 페이지 직접 확인 · 2026-12-04 3종 모두 참여 완료",
+        checked: "2026-12-04",
+        verified: true,
+        posted: "2026-12-04",
+        tip: "세 이벤트가 따로 응모돼서 3번 기회가 생깁니다. 능력고사는 정답을 바로 알려주고, 타입테스트는 결과 카드를 카카오톡으로 공유하는 단계가 하나 더 있습니다."
+      },
+{
+        id: "survey-kdca-health-talk",
+        cat: "survey",
+        title: "국민 제안 캠페인 「건강 궁금증 톡(Talk)」",
+        host: "질병관리청 국가건강정보포털",
+        benefit: "모바일 커피 쿠폰 2만원 (50명 추첨)",
+        condition: "평소 궁금한 건강정보와 그 이유·세부 내용을 글로 제출. 이메일만 입력. 로그인 없음. 0원",
+        deadline: "2026-12-09",
+        announce: "2026-12-16 (질병관리청 블로그·포털 공지)",
+        url: "https://form.naver.com/response/A9ez79gXKd2",
+        urlLabel: "제안 작성",
+        source: "국가건강정보포털 폼 직접 확인 · 2026-12-04 제출 완료",
+        checked: "2026-12-04",
+        verified: true,
+        posted: "2026-12-04",
+        tip: "구체적으로 쓸수록 당첨 확률이 높아진다고 안내합니다. 당첨 안내는 입력한 이메일로 오고, 경품 발송 때 휴대전화번호를 따로 받습니다."
+      },
+{
+        id: "quiz-rice-listening",
+        cat: "survey",
+        title: "2026 쌀력고사 듣기평가 이벤트",
+        host: "한국쌀산업연합회",
+        benefit: "네이버페이 포인트 5,000원 (1,000명 추첨)",
+        condition: "랩 영상 1개 본 뒤 4문항(객관식 3·주관식 1) → 휴대전화·동의. 로그인 없음. 0원",
+        deadline: "2026-12-14",
+        announce: "폼 미기재",
+        url: "https://vo.la/qCeD78L",
+        urlLabel: "퀴즈 참여",
+        source: "구글폼 직접 확인 · 2026-12-04 제출 완료",
+        checked: "2026-12-04",
+        verified: true,
+        posted: "2026-12-04",
+        tip: "문항이 4개뿐이고 1,000명을 뽑아 확률이 높습니다. 구글 계정 정보는 응답에 남지 않습니다."
+      },
+{
+        id: "survey-gwangjin-media",
+        cat: "survey",
+        title: "2026년 광진구시설관리공단 뉴미디어 만족도 조사",
+        host: "광진구시설관리공단",
+        benefit: "스타벅스 아메리카노 (50명 추첨)",
+        condition: "네이버폼 20문항. 로그인 없음. 0원",
+        deadline: "2026-12-04",
+        announce: "2026-12-09 (누리집 공지)",
+        url: "https://form.naver.com/response/LdacHg2nAVq",
+        urlLabel: "설문 참여",
+        source: "네이버폼 직접 확인 · 2026-12-04 제출 완료",
+        checked: "2026-12-04",
+        verified: true,
+        posted: "2026-12-04",
+        tip: "생활권이 광진구가 아니어도 '그 외 지역'으로 응답할 수 있습니다. 채널을 모르면 '기타'에 사유를 적으면 됩니다."
+      },
 {
         id: "survey-grtc-pr-image",
         cat: "survey",
@@ -274,11 +342,11 @@
         announce: "공고에 없음 (개별 안내)",
         url: "https://www.drought.go.kr/menu/surv/satisfactionSurv.do",
         urlLabel: "설문 참여",
-        source: "공유 목록(줍줍노트 2026-12-02) 기준 — 주관처 화면 미확인",
-        checked: "2026-12-02",
-        verified: false,
+        source: "설문 페이지 직접 확인 · 2026-12-04 제출 완료",
+        checked: "2026-12-04",
+        verified: true,
         posted: "2026-12-02",
-        tip: "가뭄 정보를 실제로 찾아본 적이 없어도 '이용 경험 없음'으로 응답할 수 있는 구성입니다. 응모 전 화면에서 참여 조건과 경품을 한 번 확인하세요."
+        tip: "처음 방문해도 '이용 기간 1개월 미만·비정기 방문'으로 답할 수 있습니다. 직업군과 이용 목적은 개인적 관심으로 고르면 됩니다."
       },
 {
         id: "survey-css-homepage",
