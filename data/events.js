@@ -1,6 +1,6 @@
 /*!
  * 아린아빠 혜택노트 — 목록 데이터
- * 최종 확인일: 2026-12-04 (대한민국 기준) / 무료혜택 35건 · 육아템 18종
+ * 최종 확인일: 2026-12-04 (대한민국 기준) / 무료혜택 40건 · 육아템 18종
  *
  * 원칙
  *  - 참가비·제품비·배송비를 신청자가 부담하지 않는 항목만 담습니다.
@@ -25,6 +25,91 @@
     ],
 
     events: [
+{
+        id: "survey-gknu-medical-quiz",
+        cat: "survey",
+        title: "국립경국대학교 의과대학 신설 기념 빈칸 퀴즈",
+        host: "국립경국대학교",
+        benefit: "아이패드 에어 11(1명)·닌텐도 스위치2(1명)·도미노피자(25명)·BHC 치킨(50명)·투썸 아메리카노(163명) = 총 240명",
+        condition: "홍보영상 본 뒤 빈칸 정답(7글자) 입력 → 이름·휴대전화 입력. 로그인 없음. 0원",
+        deadline: "2026-12-14",
+        announce: "2026-12-21",
+        url: "https://onlinepage.co.kr/2026_gknu_medical/",
+        urlLabel: "퀴즈 참여",
+        source: "대학 이벤트 페이지 직접 확인 · 2026-12-04 제출 완료",
+        checked: "2026-12-04",
+        verified: true,
+        posted: "2026-12-04",
+        tip: "정답은 7글자 기관명입니다. 인스타 팔로우·유튜브 구독은 당첨확률 UP 선택 조건이라 하지 않아도 응모됩니다. 240명 추첨으로 경품 규모가 큰 편입니다."
+      },
+{
+        id: "survey-kto-nighttourism",
+        cat: "survey",
+        title: "야간관광 테마관 운영 만족도 조사",
+        host: "한국관광공사",
+        benefit: "네이버페이 5천원 100명 + 올리브영 3만원 3명",
+        condition: "네이버폼 13문항(약 3분). 로그인 없이 응답. 0원",
+        deadline: "2026-12-08",
+        announce: "2026-12-11",
+        url: "https://form.naver.com/response/40fhsz2VPHw",
+        urlLabel: "설문 참여",
+        source: "대한민국 구석구석 이벤트와 네이버폼 직접 확인 · 2026-12-04 제출 완료",
+        checked: "2026-12-04",
+        verified: true,
+        posted: "2026-12-04",
+        tip: "방문 목적에 '이벤트 참여'가 있어 처음 접한 사람도 사실대로 응모할 수 있습니다. 13문항으로 짧습니다."
+      },
+{
+        id: "survey-kpipa-readingin",
+        cat: "survey",
+        title: "2026 독서IN 홈페이지 만족도 조사",
+        host: "한국출판문화산업진흥원",
+        benefit: "메가커피 아메리카노 50명 추첨",
+        condition: "구글폼 3페이지 17문항(약 4분). 로그인 없이 응답. 0원",
+        deadline: "2026-12-06",
+        announce: "폼 미기재 (개별 문자 발송)",
+        url: "https://forms.gle/bN4AkB5AQwPRNaJ6",
+        urlLabel: "설문 참여",
+        source: "독서IN 공지와 구글폼 직접 확인 · 2026-12-04 제출 완료",
+        checked: "2026-12-04",
+        verified: true,
+        posted: "2026-12-04",
+        tip: "이용 경험이 적어도 '이용한 적 없음·정기적이지 않음'으로 사실대로 응답하면 참여됩니다. 50명 추첨입니다."
+      },
+{
+        id: "survey-gjmental-homepage",
+        cat: "survey",
+        title: "2026년 광주광역정신건강복지센터 홈페이지 만족도 조사",
+        host: "광주광역정신건강복지센터",
+        benefit: "올리브영 모바일 상품권 (60명 추첨)",
+        condition: "구글폼 5페이지(약 8분). 로그인 없이 응답. 0원",
+        deadline: "2026-12-06",
+        announce: "폼 미기재",
+        url: "https://forms.gle/i7d7yaxJtBTdpyTJ7",
+        urlLabel: "설문 참여",
+        source: "센터 이벤트 공지와 구글폼 직접 확인 · 2026-12-04 제출 완료",
+        checked: "2026-12-04",
+        verified: true,
+        posted: "2026-12-04",
+        tip: "거주지 문항에 '기타(광주 외)' 선택지가 있어 다른 지역에서도 참여됩니다. 처음 방문 기준으로 응답하면 됩니다."
+      },
+{
+        id: "survey-ggac-sns",
+        cat: "survey",
+        title: "2026 SNS 채널 이용자 만족도 조사",
+        host: "경기아트센터",
+        benefit: "굽네치킨 2만원 5명 + 메가커피 아이스아메리카노 195명 = 총 200명",
+        condition: "네이버폼 3페이지 18문항(약 7분). 로그인·구독·캡처 없이 응답. 0원",
+        deadline: "2026-12-09",
+        announce: "2026-12-23 (SNS 채널 게시)",
+        url: "https://form.naver.com/response/K03kpNT3INE",
+        urlLabel: "설문 참여",
+        source: "경기아트센터 이벤트 게시글과 네이버폼 직접 확인 · 2026-12-04 제출 완료",
+        checked: "2026-12-04",
+        verified: true,
+        posted: "2026-12-04",
+        tip: "채널을 둘러보고 선호 콘텐츠·형식을 고르는 설문입니다. 구독 인증이나 캡처 첨부는 없고 200명 추첨입니다."
+      },
 {
         id: "survey-rcs-homepage",
         cat: "survey",
