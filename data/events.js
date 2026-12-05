@@ -1,6 +1,6 @@
 /*!
  * 아린아빠 혜택노트 — 목록 데이터
- * 최종 확인일: 2026-12-04 (대한민국 기준) / 무료혜택 47건 · 육아템 18종
+ * 최종 확인일: 2026-12-05 (대한민국 기준) / 무료혜택 41건 · 육아템 18종
  *
  * 원칙
  *  - 참가비·제품비·배송비를 신청자가 부담하지 않는 항목만 담습니다.
@@ -14,7 +14,7 @@
   "use strict";
 
   var DATA = {
-    updatedAt: "2026-12-04",
+    updatedAt: "2026-12-05",
 
     categories: [
       { id: "all", label: "전체" },
@@ -25,6 +25,75 @@
     ],
 
     events: [
+{
+        id: "survey-paju-publishing",
+        cat: "survey",
+        title: "「파주출판문화정보산업단지 기본계획」 설문조사",
+        host: "파주시 (수행 ㈜데이타트렌드)",
+        benefit: "커피 쿠폰 선착순 650명",
+        condition: "0원. 출판단지 근로자·입주기업·일반 시민 대상 구글폼 설문(약 5분). 로그인 없음",
+        target: "파주시 외 거주자는 시·도만 적으면 참여 가능",
+        deadline: "2026-12-31",
+        announce: "선착순 지급 (별도 발표 없음)",
+        url: "https://forms.gle/dHzG9Rn2CEpEG6dP7",
+        urlLabel: "설문 참여",
+        source: "파주시 용역 설문 폼 직접 확인 · 2026-12-05 제출 완료",
+        checked: "2026-12-05",
+        verified: true,
+        posted: "2026-12-05",
+        tip: "선착순 650명이라 일찍 참여할수록 좋습니다. 출판도시를 방문한 적이 없으면 '방문한 적 없음'을 고르면 관련 문항을 건너뛰고 짧게 끝납니다."
+      },
+{
+        id: "contest-moel-ai-question",
+        cat: "contest",
+        title: "「AI시대 고용노동정책, 국민이 질문한다」 질문 공모",
+        host: "고용노동부·한국노동연구원",
+        benefit: "온누리상품권 50만원 등 우수작 시상",
+        condition: "0원. AI 시대 고용노동정책에 대한 질문(100자)과 그 이유를 적어 제출. 로그인 없음",
+        deadline: "2026-12-08",
+        announce: "개별 안내 (공고 미기재)",
+        url: "https://form.naver.com/response/Iqcm5Jzk4bb",
+        urlLabel: "질문 제출",
+        source: "네이버폼 직접 확인 · 2026-12-05 제출 완료",
+        checked: "2026-12-05",
+        verified: true,
+        posted: "2026-12-05",
+        tip: "추첨이 아니라 우수작 심사입니다. 막연한 불만보다 실제 업무 경험에서 나온 구체적 제도 제안이 유리하고, 질문은 100자까지만 들어갑니다."
+      },
+{
+        id: "survey-nculture-satisfaction",
+        cat: "survey",
+        title: "2026 지역N문화 만족도 조사 이벤트",
+        host: "지역N문화 (한국문화정보원)",
+        benefit: "이디야 아메리카노 100명 · 카카오톡 선물하기 3만원 10명",
+        condition: "0원. 구글폼 만족도 설문(만 14세 이상, 1인 1회). 로그인 없음",
+        deadline: "2026-12-16",
+        announce: "2026-12-18 (지역N문화 공지)",
+        url: "https://forms.gle/muEPYC9Xp81wTVfB8",
+        urlLabel: "설문 참여",
+        source: "지역N문화 공지·폼 직접 확인 · 2026-12-05 제출 완료",
+        checked: "2026-12-05",
+        verified: true,
+        posted: "2026-12-05",
+        tip: "포털을 처음 봤다면 '이번이 첫 방문'을 고르면 됩니다. 콘텐츠를 충분히 보지 못했다면 만족 유형은 '기타'에 그대로 적으면 됩니다."
+      },
+{
+        id: "survey-seojeom-on",
+        cat: "survey",
+        title: "서점ON 2026 서비스 이용자 만족도 조사",
+        host: "서점ON (동네서점 온라인 플랫폼)",
+        benefit: "다이소 모바일 상품권 5,000원 · 100명 추첨",
+        condition: "0원. 구글폼 설문(7쪽). 이용 경험이 없어도 '이번에 처음 알았다'로 참여. 로그인 없음",
+        deadline: "2026-12-20",
+        announce: "발표일 폼 미기재",
+        url: "https://docs.google.com/forms/d/e/1FAIpQLSextsK-IyWnNwUEPnyl4WN-xvSpbR5g2QPeaGyZHaxthWstCg/viewform",
+        urlLabel: "설문 참여",
+        source: "서점ON 설문 폼 직접 확인 · 2026-12-05 제출 완료",
+        checked: "2026-12-05",
+        verified: true,
+        posted: "2026-12-05",
+        tip: "미이용자는 관련 문항이 자동으로 줄어 3~4분이면 끝납니다. 경품 응모를 선택하면 마지막에 휴대전화 번호를 받습니다."
+      },
 {
         id: "campaign-sse-quiz",
         cat: "survey",
@@ -75,23 +144,6 @@
         verified: true,
         posted: "2026-12-04",
         tip: "문항이 4개뿐이고 1,000명을 뽑아 확률이 높습니다. 구글 계정 정보는 응답에 남지 않습니다."
-      },
-{
-        id: "survey-gwangjin-media",
-        cat: "survey",
-        title: "2026년 광진구시설관리공단 뉴미디어 만족도 조사",
-        host: "광진구시설관리공단",
-        benefit: "스타벅스 아메리카노 (50명 추첨)",
-        condition: "네이버폼 20문항. 로그인 없음. 0원",
-        deadline: "2026-12-04",
-        announce: "2026-12-09 (누리집 공지)",
-        url: "https://form.naver.com/response/LdacHg2nAVq",
-        urlLabel: "설문 참여",
-        source: "네이버폼 직접 확인 · 2026-12-04 제출 완료",
-        checked: "2026-12-04",
-        verified: true,
-        posted: "2026-12-04",
-        tip: "생활권이 광진구가 아니어도 '그 외 지역'으로 응답할 수 있습니다. 채널을 모르면 '기타'에 사유를 적으면 됩니다."
       },
 {
         id: "survey-grtc-pr-image",
@@ -247,23 +299,6 @@
         tip: "후보 30건 중 10개에 투표하면 응모가 됩니다. 사이트가 간헐적으로 느려질 수 있으니 여유를 두고 접속하세요. 참여자 250명 추첨이라 대규모입니다."
       },
 {
-        id: "survey-gnews-portal",
-        cat: "survey",
-        title: "경기도뉴스포털 홈페이지 이용실태 및 만족도 조사",
-        host: "경기도",
-        benefit: "네이버페이 포인트 5천원권 (400명 추첨)",
-        condition: "경기도 여론조사 시스템 22문항. 휴대폰 번호만으로 응모, 로그인 없음. 0원",
-        deadline: "2026-12-04",
-        announce: "12월 중 (개별 연락)",
-        url: "https://survey.gg.go.kr/app/onvy/qestnnm.do?onvySn=548",
-        urlLabel: "설문 참여",
-        source: "경기도 공고와 설문 시스템 직접 확인 · 2026-12-04 제출 완료",
-        checked: "2026-12-04",
-        verified: true,
-        posted: "2026-12-04",
-        tip: "만 14세 이상 누구나 참여 가능하고 경기도민 제한은 없습니다. 400명 추첨이라 오늘 마감 건 중 기대값이 가장 높습니다."
-      },
-{
         id: "survey-e2u-quiz",
         cat: "survey",
         title: "퀴즈풀고 맥북받자! 에너지정책소통센터·에너지뉴스클리핑(E2U) 홍보캠페인",
@@ -315,23 +350,6 @@
         tip: "개선 의견 주관식이 필수라 두세 문장을 적어야 제출됩니다. 이벤트 페이지의 '설문조사 참여하기' 버튼을 눌러도 같은 폼이 열립니다."
       },
 {
-        id: "survey-koem-esg",
-        cat: "survey",
-        title: "2026 해양환경공단 ESG경영보고서 중대성평가 설문",
-        host: "해양환경공단",
-        benefit: "메가커피 기프티콘 (200명 추첨)",
-        condition: "설문 약 5~10분. 로그인 없음. 만 14세 이상. 사은품용 휴대폰 번호는 선택 입력. 0원",
-        deadline: "2026-12-04",
-        announce: "공고에 없음 (개별 안내)",
-        url: "https://ko.surveymonkey.com/r/FBVJMMZ",
-        urlLabel: "설문 참여",
-        source: "설문 첫 화면 직접 확인(2026-12-03 제출 완료) — 경품 200명은 공유 목록 기준",
-        checked: "2026-12-03",
-        verified: false,
-        posted: "2026-12-03",
-        tip: "이해관계자 유형에서 '기타'를 골라 '일반 국민'을 적으면 되고, 중요도 문항 25개 뒤에 관점별 50문항이 이어집니다. 시간 여유가 있을 때 하세요."
-      },
-{
         id: "survey-drought-portal",
         cat: "survey",
         title: "국가가뭄정보포털 사용자 만족도 조사 이벤트",
@@ -349,23 +367,6 @@
         tip: "처음 방문해도 '이용 기간 1개월 미만·비정기 방문'으로 답할 수 있습니다. 직업군과 이용 목적은 개인적 관심으로 고르면 됩니다."
       },
 {
-        id: "survey-css-homepage",
-        cat: "survey",
-        title: "2026 중앙사회서비스원 대표 홈페이지 이용자 만족도 조사",
-        host: "중앙사회서비스원",
-        benefit: "메가커피 아이스 아메리카노 (100명 추첨)",
-        condition: "네이버폼 설문 응답(약 3분). 로그인·본인인증 없음. 0원",
-        deadline: "2026-12-04",
-        announce: "공고에 없음 (개별 안내)",
-        url: "https://form.naver.com/response/437vkgwWY3G",
-        urlLabel: "설문 참여",
-        source: "공유 목록(줍줍노트 2026-12-02) 기준 — 폼 화면 미확인",
-        checked: "2026-12-02",
-        verified: false,
-        posted: "2026-12-02",
-        tip: "홈페이지를 처음 본 경우 방문 빈도는 '1회 미만'으로 골라도 응모할 수 있습니다."
-      },
-{
         id: "survey-gwcf-cs",
         cat: "survey",
         title: "2026 강원문화재단 고객만족도 조사",
@@ -381,23 +382,6 @@
         verified: false,
         posted: "2026-12-02",
         tip: "강원 지역 문화사업을 접해보지 않았어도 참여할 수 있는 만족도 조사형입니다."
-      },
-{
-        id: "survey-unikorea-nkp",
-        cat: "survey",
-        title: "2026년 북한정보포털 설문조사",
-        host: "통일부",
-        benefit: "모바일 상품권 (300명 추첨)",
-        condition: "북한정보포털 첫 화면 팝업에서 설문 응답(16문항, 약 3분). 로그인·본인인증 없음. 이름·휴대폰과 개인정보 동의 필요. 0원",
-        deadline: "2026-12-04",
-        announce: "2026-12-11 (개별 문자)",
-        url: "https://nkinfo.unikorea.go.kr/nkp/main/portalMain.do",
-        urlLabel: "포털 접속",
-        source: "북한정보포털 팝업 직접 확인(2026-11-29 제출)",
-        checked: "2026-11-29",
-        verified: true,
-        posted: "2026-11-29",
-        tip: "팝업을 닫았다면 새로고침하면 다시 뜹니다. 처음 방문이면 사용 기간 '3개월 미만', 방문 빈도 '처음 방문'을 고르면 되고, 300명을 뽑습니다."
       },
 {
         id: "survey-incheon-airport-csr",
@@ -451,23 +435,6 @@
         posted: "2026-11-28",
         target: "인스타그램 계정 보유자",
         tip: "짧은 글로 참여하는 0원 이벤트지만 인스타그램 게시물에서 댓글로 응모하는 방식이라 계정 공개 활동이 필요합니다."
-      },
-{
-        id: "survey-kihasa-quiz",
-        cat: "survey",
-        title: "2026년 보건복지데이터포털 11월 퀴즈 이벤트",
-        host: "한국보건사회연구원 보건복지데이터포털",
-        benefit: "커피 기프티콘 (100명)",
-        condition: "공지사항의 '이벤트 폼으로 이동' → 모아폼에서 퀴즈 응답. 0원",
-        deadline: "2026-12-04",
-        announce: "확인 필요",
-        url: "https://www.kihasa.re.kr/dataportal/kor/board/BoardDetail.html?board_class=BOARD02&board_seq=11266",
-        urlLabel: "공지·퀴즈 보기",
-        source: "보건복지데이터포털 공지사항 직접 확인(2026-11-28)",
-        checked: "2026-11-28",
-        verified: true,
-        posted: "2026-11-28",
-        tip: "설문 폼이 'AI 대신 답변 금지'를 명시하고 있어 직접 풀어야 합니다. 100명을 뽑는 퀴즈형입니다."
       },
 {
         id: "survey-keri-sns",
@@ -539,24 +506,6 @@
         tip: "하이GT나 플랫폼을 거의 쓰지 않았어도 '연 1~2회(거의 사용 안 함)'로 골라 16문항을 끝까지 응답할 수 있습니다. 1인 1회만 인정됩니다."
       },
 {
-        id: "survey-nps-quiz",
-        cat: "survey",
-        title: "국민연금공단·대한노인회 기초연금 온라인 간편신청 초성퀴즈",
-        host: "국민연금공단·대한노인회 중앙회",
-        benefit: "1만원 모바일 편의점·마트 상품권 400명 추첨",
-        condition: "안내 영상을 보고 초성퀴즈 정답 제출 + 인적사항 입력. 0원",
-        deadline: "2026-12-04",
-        announce: "2026-12-08 (대한노인회 중앙회 안내·개별 연락)",
-        url: "https://nps-event.taeris.co.kr/",
-        urlLabel: "퀴즈 참여",
-        source: "국민연금공단 보도자료(2026-11-20) · 이벤트 페이지 직접 확인",
-        checked: "2026-11-23",
-        verified: true,
-        posted: "2026-11-23",
-        target: "대한노인회 가입 회원·경로당 이용 어르신·소속 직원",
-        tip: "400명을 뽑는 큰 추첨이지만 참여 대상이 대한노인회 회원·경로당 이용 어르신·소속 직원으로 한정돼 있습니다."
-      },
-{
         id: "survey-pps-stats",
         cat: "survey",
         title: "조달사업통계 만족도·개선의견 설문",
@@ -575,58 +524,6 @@
         tip: "조달사업통계를 실제로 쓰는 사람 대상입니다. 이용 경험이 없으면 응답이 어렵습니다."
       },
 {
-        id: "survey-busan-simin",
-        cat: "survey",
-        title: "부산 시민열린마루 홈페이지 개선의견 이벤트",
-        host: "부산광역시",
-        benefit: "동백전 정책지원금 2만원 · 20명 추첨",
-        condition: "0원. 구글폼에 개선의견 작성·제출 · 시정에 관심 있는 시민 누구나",
-        target: "부산 시민",
-        deadline: "2026-12-04",
-        announce: "부산시 공지사항",
-        url: "https://forms.gle/d4qEg4VeLMq3tfbU6",
-        urlLabel: "의견 작성하기",
-        source: "부산광역시 통합 공지사항(busan.go.kr)",
-        checked: "2026-11-17",
-        verified: true,
-        posted: "2026-11-17",
-        tip: "같은 기간 '시민생각'에 정책 아이디어를 올리면 편의점 상품권 1만원(50명) 이벤트에도 함께 응모됩니다."
-      },
-{
-        id: "contest-mohw-brand",
-        cat: "contest",
-        title: "「신청주의 개선」 정책브랜드 명칭·슬로건 공모전",
-        host: "보건복지부",
-        benefit: "참가자 중 100명 추첨 · 3만 원 상당 상품권",
-        condition: "0원. 정책 명칭(7자 이내)·슬로건(20자 이내)·제안 의미 + 복지사업 제안 1건, 대한민국 국민 누구나",
-        deadline: "2026-12-04",
-        announce: "별도 공지",
-        url: "https://form.naver.com/response/JsbhhcPWUcK",
-        urlLabel: "공모 참여",
-        source: "보건복지부 보도자료 포스터 QR → 네이버폼(11/20 확인)",
-        checked: "2026-11-20",
-        verified: true,
-        posted: "2026-11-20",
-        tip: "수상작 시상이 아니라 참가자 100명 추첨이라 문구 완성도보다 참여 자체가 중요합니다. 명칭·슬로건과 복지사업 제안을 각 1건씩 넣을 수 있습니다."
-      },
-                  {
-        id: "survey-yongsan-jachi-festa",
-        cat: "survey",
-        title: "2026 용산 자치이음 페스타 우승팀 맞히기",
-        host: "서울 용산구",
-        benefit: "커피 쿠폰 5,000원 상당 (100명 추첨)",
-        condition: "네이버폼에서 우승 예상 팀 1개 선택 + 이름·연락처. 로그인 없음, 누구나. 0원",
-        deadline: "2026-12-04T14:00",
-        announce: "발표회 후 7일 이내 개별 발송",
-        url: "https://form.naver.com/response/KGJgBefl2Eg",
-        urlLabel: "퀴즈 참여",
-        source: "용산구 자치이음 페스타 안내 · 네이버폼 직접 확인(2026-11-30 제출)",
-        checked: "2026-11-30",
-        verified: true,
-        posted: "2026-11-30",
-        tip: "정답자가 100명보다 적으면 정답자 전원이 받는 구조입니다. 응원 메시지는 필수가 아닙니다."
-      },
-      {
         id: "survey-mois-homepage",
         cat: "survey",
         title: "2026년 행정안전부 대표 홈페이지 이용자 만족도 조사",
@@ -643,7 +540,7 @@
         posted: "2026-11-30",
         tip: "휴대폰 번호는 하이픈 없이 10~11자리로 넣어야 제출됩니다. 200명을 뽑습니다."
       },
-      {
+{
         id: "survey-gimpo-health",
         cat: "survey",
         title: "2027년 김포시 통합건강증진사업 설문조사",
@@ -661,7 +558,7 @@
         posted: "2026-11-30",
         tip: "김포시민만 참여할 수 있는 조사입니다. 고촌읍 거주로 답하면 되고 100명을 뽑습니다."
       },
-      {
+{
         id: "survey-mois-goodprice",
         cat: "survey",
         title: "착한가격업소 및 홈페이지 이용자 만족도 설문조사",
@@ -678,7 +575,7 @@
         posted: "2026-11-30",
         tip: "착한가격업소를 한 번도 이용하지 않았어도 '이용하지 않는다'로 답하고 개선 의견을 쓰면 됩니다."
       },
-      {
+{
         id: "survey-at-strategy",
         cat: "survey",
         title: "aT 2026년 중장기경영전략 2차 설문조사",
@@ -695,7 +592,7 @@
         posted: "2026-11-30",
         tip: "10점 척도 문항이 많지만 정답이 없어 3분이면 끝납니다. 보완 의견 한 칸만 쓰면 됩니다."
       },
-      {
+{
         id: "delivery-jerajin-gamtae",
         cat: "delivery",
         title: "[제라진컴퍼니] 심플리프로즌 감태바질페스토 10 - 1차 배송형 체험단",
@@ -712,7 +609,7 @@
         posted: "2026-11-30",
         tip: "신청 47명 / 45명 모집으로 경쟁이 거의 없던 캠페인입니다. 후기가 필수라 선정되면 요리 장면 촬영이 필요합니다."
       },
-      {
+{
         id: "delivery-markzeit-grip",
         cat: "delivery",
         title: "[마크제트] 맥세이프 그립톡 24차 배송형 체험단",
@@ -729,7 +626,7 @@
         posted: "2026-11-30",
         tip: "신청 57명 / 10명 모집이던 캠페인입니다. 그립톡을 붙인 채 결제·교통카드 태그하는 장면을 움짤로 담아야 합니다."
       },
-      {
+{
         id: "contest-krace-slogan",
         cat: "contest",
         title: "2026 대국민 경륜·경정 건전화 공모전 (슬로건 부문)",
@@ -746,7 +643,7 @@
         posted: "2026-11-30",
         tip: "당선과 별개로 참가자 30명을 추첨해 네이버페이 3만원을 줍니다. 생성형 AI로 만든 작품도 받습니다."
       },
-      {
+{
         id: "survey-chungnam-culture-portal",
         cat: "survey",
         title: "2026 충남문화포털 이용자 만족도 조사 및 경품 이벤트",
@@ -763,7 +660,7 @@
         posted: "2026-12-01",
         tip: "포털을 처음 봤다면 방문 빈도 '1회 미만'을 고르면 됩니다. 정성 응답자에게 당첨 확률을 더 준다고 안내되어 8-2·10번 주관식을 채워 두는 편이 좋습니다. 460명을 뽑습니다."
       },
-      {
+{
         id: "survey-icpa-cs",
         cat: "survey",
         title: "2026년 인천항만공사 고객만족도 설문조사",
@@ -780,7 +677,7 @@
         posted: "2026-12-01",
         tip: "20260453 공식 홈페이지 외에 여객터미널(20260454)·iCON(20260455)·SMART 포털(20260456) 설문이 따로 있습니다. 한 문항씩 넘어가는 구성이라 시간이 조금 걸립니다."
       },
-      {
+{
         id: "survey-kh-homepage",
         cat: "survey",
         title: "2026년 국가유산진흥원 홈페이지 만족도 조사",
@@ -797,7 +694,7 @@
         posted: "2026-12-01",
         tip: "처음 방문이면 첫 문항에서 '첫 방문'을 고르면 됩니다. 한 문항씩 화면이 바뀌니 스크롤해 가며 답하세요."
       },
-      {
+{
         id: "baby-greenfinger-seroc",
         cat: "baby",
         title: "[그린핑거] 촉촉한 자연보습 베이비로션 무료체험단",
