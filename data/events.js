@@ -1,6 +1,6 @@
 /*!
  * 아린아빠 혜택노트 — 목록 데이터
- * 최종 확인일: 2026-12-05 (대한민국 기준) / 무료혜택 41건 · 육아템 18종
+ * 최종 확인일: 2026-12-05 (대한민국 기준) / 무료혜택 44건 · 육아템 18종
  *
  * 원칙
  *  - 참가비·제품비·배송비를 신청자가 부담하지 않는 항목만 담습니다.
@@ -25,6 +25,59 @@
     ],
 
     events: [
+
+
+{
+        id: "survey-gov-senior-policy",
+        cat: "survey",
+        title: "'어르신 지원 정책' 홍보 캠페인 설문 이벤트",
+        host: "대한민국 정부 (정책홍보 캠페인)",
+        benefit: "편의점 2,000원권 150명 · 베이커리 5,000원권 20명 · 백화점 1만원권 10명",
+        condition: "0원. 7페이지 설문(정책 인지·영상 평가·기억나는 정책·개선의견). 네이버폼, 로그인 없음(약 10분)",
+        deadline: "2026-12-06",
+        announce: "2026-12-11 개별 안내",
+        url: "https://form.naver.com/response/3BkHKBlbUGe",
+        urlLabel: "설문 참여",
+        source: "네이버폼 직접 확인 · 2026-12-05 제출 완료",
+        checked: "2026-12-05",
+        verified: true,
+        posted: "2026-12-05",
+        tip: "영상을 다 보지 않아도 응답은 가능하지만, '영상에서 기억나는 정책'은 본 대로만 적어야 합니다. 정성 답변 중 추첨한다고 안내돼 있습니다."
+      },
+{
+        id: "survey-tongyeong-seafood",
+        cat: "survey",
+        title: "통영 대표 명품 수산물 선정 설문조사",
+        host: "통영시",
+        benefit: "스타벅스 5,000원 교환권 100명",
+        condition: "0원. 수산물 구매 습관 + 대표 품목 선택. 네이버폼, 로그인 없음(약 3분)",
+        deadline: "2026-12-11",
+        announce: "2026-12-23 (통영시 누리집·개별 문자)",
+        url: "https://form.naver.com/response/JNGZ0eABOxH",
+        urlLabel: "설문 참여",
+        source: "네이버폼 직접 확인 · 2026-12-05 제출 완료",
+        checked: "2026-12-05",
+        verified: true,
+        posted: "2026-12-05",
+        tip: "공고상 마감은 12월 10일이지만 폼은 12월 11일 09:00에 닫힙니다. 품목은 최대 3개까지 고를 수 있습니다."
+      },
+{
+        id: "survey-gov-modu-card",
+        cat: "survey",
+        title: "「모두의 카드」 영상 캠페인 설문조사",
+        host: "대한민국 정부 (모두의 카드 캠페인)",
+        benefit: "커피 교환권 85명 · 치킨 교환권 10명 · 백화점 3만원권 5명",
+        condition: "0원. 영상 시청 후 인지·호감·품질·이용 의향 문항과 의견 작성. 네이버폼, 로그인 없음(약 8분)",
+        deadline: "2026-12-13",
+        announce: "2026-12-18 개별 안내",
+        url: "https://form.naver.com/response/8dZF4fC3RY0",
+        urlLabel: "설문 참여",
+        source: "이벤트 목록(딸깍)에서 조건·기간 확인 · 원문 폼은 참여 전 재확인 권장",
+        checked: "2026-12-05",
+        verified: false,
+        posted: "2026-12-05",
+        tip: "영상을 본 뒤 답하는 설문이라 '기억에 남는 장면' 문항이 있습니다. 영상을 보지 않았다면 그렇게 적는 편이 안전합니다."
+      },
 {
         id: "survey-paju-publishing",
         cat: "survey",
