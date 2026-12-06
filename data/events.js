@@ -1,6 +1,6 @@
 /*!
  * 아린아빠 혜택노트 — 목록 데이터
- * 최종 확인일: 2026-12-06 (대한민국 기준) / 무료혜택 60건 · 육아템 18종
+ * 최종 확인일: 2026-12-06 (대한민국 기준) / 무료혜택 64건 · 육아템 18종
  *
  * 원칙
  *  - 참가비·제품비·배송비를 신청자가 부담하지 않는 항목만 담습니다.
@@ -96,6 +96,74 @@
       },
 
 
+{
+        id: "delivery-deremaline-ampoule",
+        cat: "delivery",
+        title: "[더마라인] 디렉소 시카 엑소 솔루션 앰플 6 - 1차 배송형 체험단",
+        host: "더마라인 (택배의여왕)",
+        benefit: "디렉소 시카 엑소 솔루션 앰플 1개 (정가 5만 원 상당, 제품 무료·배송비 0원)",
+        condition: "택배의여왕 로그인 후 신청. 선정 시 네이버 블로그 리뷰(사진 15장·영상 1개·800자 이상·사용 전/후 컷·키워드: 시카앰플·올리브영 앰플) 필수",
+        deadline: "2026-12-13",
+        announce: "2026-12-14 (발표 후 12/15~12/29 리뷰)",
+        url: "https://tqueens.net/taste/1672524",
+        urlLabel: "캠페인 보기",
+        source: "택배의여왕 캠페인 페이지 확인(2026-12-06 신청 완료)",
+        checked: "2026-12-06",
+        verified: true,
+        posted: "2026-12-06",
+        tip: "신청 108명 / 10명 모집. 올리브영에서 정가 5만 원 제품을 30% 할인가에 살 수 있다는 안내를 본문에 넣는 것이 필수 조건입니다."
+      },
+{
+        id: "survey-malpyung-2026",
+        cat: "survey",
+        title: "2026 인공지능 말평 이용자 만족도 조사",
+        host: "국립국어원",
+        benefit: "네이버페이 포인트 (선착순 소진)",
+        condition: "0원. 구글폼 8단계 설문(약 5~7분). 서비스를 써 보지 않았어도 1·2번 '기타'에 그대로 적어 참여. 로그인 없음",
+        deadline: "2026-12-09",
+        announce: "선착순 지급 (폼에 발표일 없음)",
+        url: "https://docs.google.com/forms/d/e/1FAIpQLScgJ9IwRxTUjYTOd2WMw6xgLeEi7FQ_nbO6hMIrnJ2qQ3IGIQ/viewform",
+        urlLabel: "설문 참여",
+        source: "구글폼 직접 확인 · 2026-12-06 제출 완료",
+        checked: "2026-12-06",
+        verified: true,
+        posted: "2026-12-06",
+        tip: "이용 경험이 없으면 품질 문항은 '보통이다', 9번 이용 여부는 '아니다'로 고르고 10번에 정책 제언을 적으면 됩니다. 선착순이라 빠를수록 좋습니다."
+      },
+{
+        id: "survey-mimi-calendar-2027",
+        cat: "survey",
+        title: "2027 미미 달력 증정 이벤트 (미미월드 제품 설문)",
+        host: "미미월드",
+        benefit: "2027 미미 달력 1부 (200명 추첨)",
+        condition: "0원. 구글폼 5단계 설문(약 3분). 구매 경험이 없어도 참여. 로그인 없음",
+        deadline: "2026-12-06",
+        announce: "2026-12-07 추첨 후 당첨자에게 순차 발송",
+        url: "https://docs.google.com/forms/d/e/1FAIpQLSeGBZGkCRytK_76udn4L0m5HGAqDyJiBosX7MOfMxz59hvTGQ/viewform",
+        urlLabel: "설문 참여",
+        source: "구글폼 직접 확인 · 2026-12-06 제출 완료",
+        checked: "2026-12-06",
+        verified: true,
+        posted: "2026-12-06",
+        tip: "제품을 몰라도 '알고 있는 제품 없음 · 이번 설문을 통해 처음 알게 됨'으로 응답하면 3분이면 끝납니다."
+      },
+{
+        id: "survey-women-rights-quiz",
+        cat: "survey",
+        title: "「유공자 인터뷰 영상」 빈칸 채우기 퀴즈 (2026 여성폭력 추방주간)",
+        host: "한국여성인권진흥원",
+        benefit: "음료 모바일 쿠폰 1,500원 (200명 추첨)",
+        condition: "0원. 영상 1분 시청 후 빈칸 정답과 만족도 문항 응답(약 3분). 네이버폼, 로그인 없이 이름·연락처만 입력",
+        deadline: "2026-12-06",
+        announce: "2026-12-08",
+        url: "https://form.naver.com/response/JJ8krR87zA1",
+        urlLabel: "퀴즈 참여",
+        source: "네이버폼 직접 확인 · 2026-12-06 제출 완료",
+        checked: "2026-12-06",
+        verified: true,
+        posted: "2026-12-06",
+        tip: "빈칸 정답은 '시선과 관심'입니다. 마지막 페이지의 개인정보 동의·확인 두 칸을 체크해야 제출됩니다."
+      },
 {
         id: "survey-gov-senior-policy",
         cat: "survey",
