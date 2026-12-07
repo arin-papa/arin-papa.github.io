@@ -1,6 +1,6 @@
 /*!
  * 아린아빠 혜택노트 — 목록 데이터
- * 최종 확인일: 2026-12-07 (대한민국 기준) / 무료혜택 60건 · 육아템 18종
+ * 최종 확인일: 2026-12-07 (대한민국 기준) / 무료혜택 61건 · 육아템 18종
  *
  * 원칙
  *  - 참가비·제품비·배송비를 신청자가 부담하지 않는 항목만 담습니다.
@@ -25,6 +25,40 @@
     ],
 
     events: [
+{
+        id: "survey-kgonggam-homepage",
+        cat: "survey",
+        title: "2026 K-공감 누리집 만족도 조사",
+        host: "문화체육관광부 정책주간지 K-공감",
+        benefit: "배달의민족 3만원 상당 10명 포함 총 180명 추첨",
+        condition: "K-공감 누리집(gonggam.korea.kr)을 둘러본 뒤 만족도 조사 응답. 네이버폼이 로그인 없이 열리며 이름·연락처만 입력",
+        deadline: "2026-12-10",
+        announce: "2026-12-16 (개별 지급)",
+        url: "https://form.naver.com/response/JHhdZ41OxC8",
+        urlLabel: "설문 참여",
+        source: "K-공감 누리집 팝업·네이버폼 직접 확인 · 2026-12-07 응모 완료",
+        checked: "2026-12-07",
+        verified: true,
+        posted: "2026-12-07",
+        tip: "누리집 메인 팝업의 '2026 K-공감 이벤트' 배너가 이 폼으로 연결됩니다. 성별·연령·방문 횟수·알게 된 경로와 만족도 5문항, 자유 의견으로 3분쯤 걸립니다."
+      },
+{
+        id: "survey-moef-policy-mvp",
+        cat: "survey",
+        title: "2026년 재정경제부 정책 MVP 선정 국민투표",
+        host: "재정경제부",
+        benefit: "2만원 상당 모바일 기프티콘 100명 추첨",
+        condition: "정책과제 5개·지원과제 2개를 골라 투표. 로그인 없이 이름·휴대전화만 입력(약 2분)",
+        deadline: "2026-12-11",
+        announce: "2026-12-18 (개별 지급)",
+        url: "https://finance.opentest.kr/",
+        urlLabel: "투표 참여",
+        source: "재정경제부 이벤트 페이지 직접 확인 · 2026-12-07 응모 완료",
+        checked: "2026-12-07",
+        verified: true,
+        posted: "2026-12-07",
+        tip: "정책과제는 정확히 5개, 지원과제는 2개를 골라야 '투표 완료'가 열립니다. 각 항목의 '상세보기'로 사업 설명을 볼 수 있고 SNS 공유는 의무가 아닙니다."
+      },
 {
         id: "survey-incheon-airport-esg",
         cat: "survey",
@@ -896,24 +930,6 @@
         verified: true,
         posted: "2026-12-05",
         tip: "북항을 가 본 적이 없으면 '이번 설문을 통해 처음 알게 되었다'를 고르면 방문 관련 문항이 건너뛰어집니다. 경험 문항 표는 '몰랐음'으로 답하면 됩니다."
-      },
-{
-        id: "survey-nlk-homepage",
-        cat: "survey",
-        title: "국립중앙도서관 하반기 대표 누리집 이용 만족도 설문조사",
-        host: "국립중앙도서관",
-        benefit: "커피음료 교환권 1매 100명",
-        condition: "0원. 7점 척도 34문항을 홈페이지에서 바로 제출. 로그인 없음(약 7분)",
-        target: "국립중앙도서관 대표 누리집 이용자",
-        deadline: "2026-12-07",
-        announce: "2026-12-14 누리집 공지공고",
-        url: "https://www.nl.go.kr/NL/contents/N41000000000.do?schM=surveyreg&svIdx=840",
-        urlLabel: "설문 참여",
-        source: "국립중앙도서관 설문 페이지 직접 확인 · 2026-12-05 제출 완료",
-        checked: "2026-12-05",
-        verified: true,
-        posted: "2026-12-05",
-        tip: "서비스 문의 경험이 없으면 2.6~2.8 문항에서 '해당없음'을 고르면 됩니다. 참여가 몰리면 조기 마감될 수 있어 12/7 전에 하는 편이 좋습니다."
       },
 {
         id: "quiz-yeonje-recycle",
