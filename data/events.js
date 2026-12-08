@@ -1,6 +1,6 @@
 /*!
  * 아린아빠 혜택노트 — 목록 데이터
- * 최종 확인일: 2026-12-07 (대한민국 기준) / 무료혜택 61건 · 육아템 18종
+ * 최종 확인일: 2026-12-08 (대한민국 기준) / 무료혜택 64건 · 육아템 18종
  *
  * 원칙
  *  - 참가비·제품비·배송비를 신청자가 부담하지 않는 항목만 담습니다.
@@ -14,7 +14,7 @@
   "use strict";
 
   var DATA = {
-    updatedAt: "2026-12-07",
+    updatedAt: "2026-12-08",
 
     categories: [
       { id: "all", label: "전체" },
@@ -25,6 +25,57 @@
     ],
 
     events: [
+{
+        id: "survey-stop-homepage-2026",
+        cat: "survey",
+        title: "2026년 한국여성인권진흥원 홈페이지 이용자 만족도 조사",
+        host: "한국여성인권진흥원",
+        benefit: "참여자 추첨 소정의 상품 (공고에 종류·인원·금액 미기재)",
+        condition: "진흥원 누리집 메인 팝업의 설문 배너로 들어가 만족도 13문항 응답 후 휴대전화·개인정보 동의. 로그인 없음(약 3분)",
+        deadline: "2026-12-12",
+        announce: "공고에 없음 (당첨자 개별 지급)",
+        url: "https://www.stop.or.kr/home/kor/M543401227/research/survey/view.do?idx=cb00d1a0008a85e71a41b8741facbffec54bc2d98bf17189f861b8b905a0e526",
+        urlLabel: "설문 참여",
+        source: "진흥원 메인 팝업·설문 페이지 직접 확인 · 2026-12-08 응모 완료",
+        checked: "2026-12-08",
+        verified: true,
+        posted: "2026-12-08",
+        tip: "누리집 본문이 늦게 그려져 첫 화면이 비어 보일 수 있습니다. 항목 중 '응답 속도'와 '모바일 접근성'이 따로 있어 휴대폰으로 참여하면 그대로 답하기 좋습니다."
+      },
+{
+        id: "survey-pocheon-top10-news",
+        cat: "survey",
+        title: "2026년 포천시 10대 뉴스 선정 및 시민 의견 수렴 설문조사",
+        host: "포천시",
+        benefit: "CU 모바일상품권 1만원 100명 + 포천시 캐릭터 키링 20명 추첨",
+        condition: "10대 뉴스 후보 18건 중 3개 선택과 시민 의견 작성 후 연령·거주지·휴대전화 입력. 네이버폼이 로그인 없이 열립니다(약 5분)",
+        deadline: "2026-12-10T23:30",
+        announce: "2026-12-14 (개별 연락·발송)",
+        url: "https://form.naver.com/response/JeNoRB6NWod",
+        urlLabel: "설문 참여",
+        source: "포천시 설문 폼 직접 확인 · 2026-12-08",
+        checked: "2026-12-08",
+        verified: true,
+        posted: "2026-12-08",
+        tip: "6번 '알게 된 경로'는 7개 중 정확히 3개를 골라야 넘어갑니다. 9번 의견을 150자 이상 쓰면 키링 20명 추첨에 함께 들어갑니다(당첨 인원이 적어 경쟁이 셉니다)."
+      },
+{
+        id: "survey-keiti-homepage-2026",
+        cat: "survey",
+        title: "2026년 한국환경산업기술원 홈페이지 사용자 만족도 조사",
+        host: "한국환경산업기술원",
+        benefit: "샴푸+클렌징바 세트 160명 추첨",
+        condition: "누구나 참여 가능한 구글폼 8페이지 설문(약 6분) 후 인적사항 입력. 로그인·본인인증 없음",
+        deadline: "2026-12-10",
+        announce: "공고 참고 (당첨자 개별 발송)",
+        url: "https://docs.google.com/forms/d/e/1FAIpQLScBc-RLUVVxFAZGqHG4j0mhwkf5S2mqt_Rfpha9KyCdDxMiCA/viewform",
+        urlLabel: "설문 참여",
+        source: "한국환경산업기술원 구글폼 표지 직접 확인 · 경품·마감은 공유 자료(모아픽) 기준",
+        checked: "2026-12-08",
+        verified: false,
+        posted: "2026-12-08",
+        tip: "표지에서 '다음'을 누르면 문항이 시작됩니다. 경품이 실물 세트라 당첨 시 받을 주소를 정확히 적어 두세요."
+      },
 {
         id: "survey-kgonggam-homepage",
         cat: "survey",
