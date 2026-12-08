@@ -1,6 +1,6 @@
 /*!
  * 아린아빠 혜택노트 — 목록 데이터
- * 최종 확인일: 2026-12-08 (대한민국 기준) / 무료혜택 74건 · 육아템 18종
+ * 최종 확인일: 2026-12-08 (대한민국 기준) / 무료혜택 78건 · 육아템 18종
  *
  * 원칙
  *  - 참가비·제품비·배송비를 신청자가 부담하지 않는 항목만 담습니다.
@@ -25,6 +25,74 @@
     ],
 
     events: [
+{
+        id: "survey-koddi-chatcody-2026",
+        cat: "survey",
+        title: "대국민 장애인복지서비스제도 인지조사 및 챗코디 이용만족도 조사",
+        host: "보건복지부·한국장애인개발원",
+        benefit: "CU 모바일상품권 1만원 상당 200명 추첨",
+        condition: "2026년 새로 도입된 장애인정책 퀴즈(2~9번)와 챗코디 만족도 응답 후 휴대전화 입력. 네이버폼이 로그인 없이 열립니다(약 4분)",
+        deadline: "2026-12-15T23:30",
+        announce: "2026-12-22 (개별 문자 발송)",
+        url: "https://form.naver.com/response/BSVsqyqZKSG",
+        urlLabel: "설문 참여",
+        source: "폼 원문과 주최 안내(국민생각함 생각모음) 직접 확인 · 2026-12-08 응모 완료",
+        checked: "2026-12-08",
+        verified: true,
+        posted: "2026-12-08",
+        tip: "2~8번 퀴즈 정답을 모두 맞힌 참여자를 우선 추첨합니다. 정답은 '모바일 장애인등록증'과 '췌장장애 등록(2026년 7월 신설)' 카드뉴스에서 확인할 수 있습니다."
+      },
+{
+        id: "survey-koddi-newsletter-2026",
+        cat: "survey",
+        title: "2026 KODDI 통계 뉴스레터 독자 의견조사",
+        host: "한국장애인개발원",
+        benefit: "모바일상품권 1만원 상당 80명 추첨",
+        condition: "2026년 발행된 통계 뉴스레터 1~3호를 본 뒤 만족도·개선의견 응답. 장애통계데이터포털 자체 설문이라 로그인 없이 제출됩니다(약 6분)",
+        deadline: "2026-12-13",
+        announce: "2026-12-16 (당첨자 개별 문자)",
+        url: "https://koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/9",
+        urlLabel: "설문 참여",
+        source: "개발원 공지와 포털 설문 원문 직접 확인 · 2026-12-08 응모 완료",
+        checked: "2026-12-08",
+        verified: true,
+        posted: "2026-12-08",
+        tip: "개발원 공지는 12.13까지로 적혀 있고 집계 사이트에는 12.15로도 올라와 있습니다. 포털 첫 화면이 늦게 그려지면 메뉴에서 '통계 뉴스레터'를 먼저 여세요."
+      },
+{
+        id: "survey-koddi-stat-quiz-2026",
+        cat: "survey",
+        title: "장애통계데이터포털 방문자 참여 이벤트 (통계 퀴즈)",
+        host: "한국장애인개발원",
+        benefit: "모바일상품권 5,000원 상당 70명 추첨",
+        condition: "포털 [알림]-[통계 퀴즈]에서 4문항(웹접근성 기능·장애인삶 패널조사 차수·암검진 수검률·변수 다운로드) 정답 선택 후 이름·휴대전화·이메일 입력. 로그인 없음",
+        deadline: "2026-12-15",
+        announce: "2026-12-16 (개별 문자)",
+        url: "https://koddi.or.kr/stat/html/user/nosr/evnt/notySrvcEvnt.do",
+        urlLabel: "퀴즈 참여",
+        source: "개발원 공지·포털 퀴즈 페이지 직접 확인 · 2026-12-08 참여 완료",
+        checked: "2026-12-08",
+        verified: true,
+        posted: "2026-12-08",
+        tip: "힌트가 각 문항 위에 붙어 있습니다(포털 공지·장애인삶패널 조사개요·건강보건통계). 정답은 화면돋보기 / 9차 / 46.4% / 파일별 다운로드입니다."
+      },
+{
+        id: "survey-koddi-portal-satisfaction-2026",
+        cat: "survey",
+        title: "2026년 장애통계데이터포털 이용자 의견조사",
+        host: "한국장애인개발원",
+        benefit: "모바일상품권 1만원 상당 100명 추첨",
+        condition: "데이터 신청·통계DB·지역별 통계 등 포털 기능을 실제로 써 보고 100여 문항 만족도에 응답. 로그인 없음(약 10분)",
+        deadline: "2026-12-15",
+        announce: "공고 참고 (당첨자 개별 발송)",
+        url: "https://koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/7",
+        urlLabel: "설문 참여",
+        source: "포털 메인 배너·설문 원문 직접 확인 · 2026-12-08",
+        checked: "2026-12-08",
+        verified: true,
+        posted: "2026-12-08",
+        tip: "포털의 개별 기능(데이터 신청, 활용 연구, 지도로 보는 통계 등) 이용 경험을 전제로 묻고 '이용 안 함' 선택지가 없습니다. 그 기능들을 써 본 분에게 맞는 설문입니다."
+      },
 {
         id: "survey-stop-homepage-2026",
         cat: "survey",
