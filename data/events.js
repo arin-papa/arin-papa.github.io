@@ -1,6 +1,6 @@
 /*!
  * 아린아빠 혜택노트 — 목록 데이터
- * 최종 확인일: 2026-12-10 (대한민국 기준) / 무료혜택 74건 · 육아템 18종
+ * 최종 확인일: 2026-12-10 (대한민국 기준) / 무료혜택 75건 · 육아템 18종
  *
  * 원칙
  *  - 참가비·제품비·배송비를 신청자가 부담하지 않는 항목만 담습니다.
@@ -25,6 +25,23 @@
     ],
 
     events: [
+{
+        id: "survey-kimst-insight-4q-2026",
+        cat: "survey",
+        title: "2026년 <KIMST INSIGHT> 4차 만족도 조사",
+        host: "해양수산과학기술진흥원(KIMST)",
+        benefit: "커피 기프티콘 1만원 상당 200명 추첨",
+        condition: "0원. 네이버폼 5문항(객관식 4 + 희망 주제 1). 로그인 없이 제출되며, 설문을 게재한 12월호 전문가 칼럼을 읽고 답하는 4지선다 퀴즈가 1문항 포함",
+        deadline: "2026-12-11",
+        announce: "2026-12-15",
+        url: "https://form.naver.com/response/KW7mvLRJEp2",
+        urlLabel: "설문 참여",
+        source: "KIMST INSIGHT 12월호(정책기술동향자료 게시판) PDF·네이버폼 원문 확인 · 2026-12-10 응모 완료",
+        checked: "2026-12-10",
+        verified: true,
+        posted: "2026-12-10",
+        tip: "kimst.re.kr 자료집 > 정책기술동향자료에서 12월호 PDF를 받아 보면 됩니다. 캐나다 MAPLE 전문가 그룹 칼럼(해양 PFAS 오염)과 2027년 희망 주제를 묻고, 마감은 12월 11일 18시입니다."
+      },
 {
         id: "survey-jibang-sidae-opinion-2026",
         cat: "survey",
