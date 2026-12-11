@@ -1,6 +1,6 @@
 /*!
  * 아린아빠 혜택노트 — 목록 데이터
- * 최종 확인일: 2026-12-11 (대한민국 기준) / 무료혜택 66건 · 육아템 18종
+ * 최종 확인일: 2026-12-11 (대한민국 기준) / 무료혜택 68건 · 육아템 18종
  *
  * 원칙
  *  - 참가비·제품비·배송비를 신청자가 부담하지 않는 항목만 담습니다.
@@ -25,6 +25,57 @@
     ],
 
     events: [
+{
+        id: "survey-sahak-pension-pr-2026",
+        cat: "survey",
+        title: "2026년도 홍보성과측정 종합 설문조사",
+        host: "사립학교교직원연금공단(사학연금)",
+        benefit: "투썸플레이스 아이스 아메리카노 R 기프티콘 300명 추첨",
+        condition: "0원. 구글폼 5페이지(홍보 채널 인지도·접촉 빈도·만족도·개선의견). 가입 교직원·연금수급자·일반 국민 모두 참여할 수 있고 로그인 없이 제출됩니다",
+        deadline: "2026-12-16",
+        announce: "2026-12-22",
+        url: "https://docs.google.com/forms/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/viewform",
+        urlLabel: "설문 참여",
+        source: "사학연금 카카오톡 채널 공지(2026-12-10 게시) · 구글폼 원문 확인 · 2026-12-11 응모 완료",
+        checked: "2026-12-11",
+        verified: true,
+        posted: "2026-12-11",
+        tip: "공단 홍보 채널을 잘 모르면 신분은 '일반 국민'으로 고르고, 접촉 빈도는 낮게, 구독 채널은 '가입X'를 고르면 됩니다. 300명 추첨이라 규모가 크고 마감은 12월 16일입니다."
+      },
+{
+        id: "survey-scienceall-newyear-2026",
+        cat: "survey",
+        title: "2026 사이언스올 새해 인사말 어드벤트 EVENT",
+        host: "사이언스올",
+        benefit: "투썸플레이스 떠먹는 아박+아메리카노 R 기프티콘 100명 추첨",
+        condition: "0원. 특집페이지에서 새해 인사말 빈칸 두 곳의 과학 퀴즈를 풀고(정답 '별'·'무지개') 구글폼에 이름·연락처를 남기면 응모됩니다. 로그인 없음",
+        deadline: "2026-12-13",
+        announce: "공고 미기재",
+        url: "https://docs.google.com/forms/d/e/1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw/viewform",
+        urlLabel: "퀴즈 응모",
+        source: "사이언스올 공지(2026-12-08 게시) · 특집페이지 '새해 인사말 맞추러 가기' 원문 확인 · 2026-12-11 응모 완료",
+        checked: "2026-12-11",
+        verified: true,
+        posted: "2026-12-11",
+        tip: "빈칸을 누르면 각각 과학백과사전의 '별'·'무지개' 항목이 열립니다. 두 문제를 모두 맞혀야 응모가 인정되고, 마감은 12월 13일입니다."
+      },
+{
+        id: "survey-daegu-donggu-sns-2026",
+        cat: "survey",
+        title: "2026 대구 동구 SNS 만족도 조사",
+        host: "대구광역시 동구",
+        benefit: "스타벅스 커피 기프티콘 100명 추첨",
+        condition: "0원. 네이버폼 19문항(이용 채널·방문 빈도·만족도·선호 콘텐츠·개선점·바라는 점). 동구 SNS를 쓰지 않아도 '이용 경험 없음' 선택지가 있고 로그인 없이 제출됩니다",
+        deadline: "2026-12-16",
+        announce: "2026-12-17",
+        url: "https://form.naver.com/response/GhwLDjRGJCO",
+        urlLabel: "설문 참여",
+        source: "대구 동구청 공식 블로그 이벤트 공지(2026-12-10 게시) · 네이버폼 원문 확인 · 2026-12-11 응모 완료",
+        checked: "2026-12-11",
+        verified: true,
+        posted: "2026-12-11",
+        tip: "동구 SNS를 쓰지 않아도 '이용 경험 없음'으로 끝까지 응답할 수 있습니다. 선호 콘텐츠·2027 희망 콘텐츠·개선점은 각각 최대 3개까지 골라야 제출됩니다. 마감 12월 16일."
+      },
 {
         id: "survey-onewindow-satisfaction-2026",
         cat: "survey",
@@ -313,24 +364,6 @@
         verified: true,
         posted: "2026-12-09",
         tip: "반드시 3개를 골라야 제출됩니다(2개·1개면 '정확히 3개의 옵션을 선택해야 합니다' 안내). 후보 순서는 새로고침할 때마다 달라집니다."
-      },
-{
-        id: "contest-miryang-ai-poster",
-        cat: "contest",
-        title: "밀양아리랑대축제 AI 포스터 공모전",
-        host: "밀양시",
-        benefit: "선정작 상금 (공고 제2026-2646호)",
-        condition: "생성형 AI로 만든 포스터 이미지(JPG 2000×2500px) 제출. 참가비 없음. 접수는 네이버폼이라 네이버 로그인 필요",
-        deadline: "2026-12-11T18:00",
-        announce: "밀양시 공고 참고",
-        url: "https://naver.me/5imiCfUX",
-        urlLabel: "접수 페이지",
-        source: "밀양시 공고문·접수 폼 확인 · 2026-12-09",
-        checked: "2026-12-09",
-        verified: true,
-        posted: "2026-12-09",
-        target: "네이버 로그인 후 접수(앱·PC 브라우저에서 참여)",
-        tip: "AI 도구 종류와 사용 범위를 접수 폼에 적어야 합니다. 외부 사진·폰트를 쓰면 안 되고, 상단에 축제 문구를 넣을 여백을 두고 만드는 편이 좋습니다."
       },
 {
         id: "survey-koddi-chatcody-2026",
@@ -839,8 +872,8 @@
         announce: "경품 개별 발송",
         url: "https://form.naver.com/response/CWlBzg7H0Lc",
         urlLabel: "설문 참여",
-        source: "김포시 보건소 안내 · 네이버폼 직접 확인(2026-11-30 제출)",
-        checked: "2026-11-30",
+        source: "김포시 보건소 안내 · 네이버폼 원문 재확인(2026-12-11)",
+        checked: "2026-12-11",
         verified: true,
         posted: "2026-11-30",
         tip: "김포시민만 참여할 수 있는 조사입니다. 고촌읍 거주로 답하면 되고 100명을 뽑습니다."
