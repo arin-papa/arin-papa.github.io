@@ -1,6 +1,6 @@
 /*!
  * 아린아빠 혜택노트 — 목록 데이터
- * 최종 확인일: 2026-12-11 (대한민국 기준) / 무료혜택 64건 · 육아템 18종
+ * 최종 확인일: 2026-12-11 (대한민국 기준) / 무료혜택 66건 · 육아템 18종
  *
  * 원칙
  *  - 참가비·제품비·배송비를 신청자가 부담하지 않는 항목만 담습니다.
@@ -25,6 +25,40 @@
     ],
 
     events: [
+{
+        id: "survey-onewindow-satisfaction-2026",
+        cat: "survey",
+        title: "국가통합데이터플랫폼(원-윈도우) 홈페이지 만족도 설문조사",
+        host: "한국지능정보사회진흥원(NIA)",
+        benefit: "모바일 상품권 5,000원 100명 추첨",
+        condition: "0원. 구글폼 6페이지(만족도 5점 척도 13문항 + 서술 3문항 + 인적사항). 로그인 없이 제출되고 이메일·구글 계정은 응답에 포함되지 않습니다",
+        deadline: "2026-12-27",
+        announce: "공고 미기재",
+        url: "https://docs.google.com/forms/d/e/1FAIpQLScRb7gTeoVK-5d10OwS96I7W-TPrBMXVC0_FqEi05XZP7iPaQ/viewform",
+        urlLabel: "설문 참여",
+        source: "소통24(모두의 광장) 설문 안내(2026-12-09 게시) · data1window.kr 첫 화면 배너 원문 확인 · 2026-12-11 응모 완료",
+        checked: "2026-12-11",
+        verified: true,
+        posted: "2026-12-11",
+        tip: "data1window.kr을 먼저 둘러보고(데이터 현황·카탈로그) 답하면 쉽습니다. 누구나 참여할 수 있고, 경품 발송용 이름·휴대폰만 받습니다. 마감 12월 27일."
+      },
+{
+        id: "survey-hf-deregulation-2026",
+        cat: "survey",
+        title: "2026 규제개선 국민 만족도 조사 이벤트",
+        host: "한국주택금융공사(HF)",
+        benefit: "편의점 모바일 상품권 3,000원권 300명 추첨",
+        condition: "0원. 카카오 비즈니스폼 6문항(규제개선 사례 선택·이용 상품·연령·공감도·개선 체감·의견). 카카오 로그인 세션이 있으면 이름·휴대폰이 자동 입력됩니다",
+        deadline: "2026-12-17",
+        announce: "2026-12-31",
+        url: "https://bizformplus.kakao.com/form/MA-5408",
+        urlLabel: "설문 참여",
+        source: "카카오 비즈니스폼 원문(2026-12-10 게시) 확인 · 2026-12-11 응모 완료",
+        checked: "2026-12-11",
+        verified: true,
+        posted: "2026-12-11",
+        tip: "규제개선 대표사례 5건을 먼저 읽고 가장 도움된 사례를 고르면 됩니다. 마지막에 [필수] 개인정보 제3자 제공 동의만 체크하면 되고 마케팅 동의는 선택입니다. 마감 12월 17일."
+      },
 {
         id: "survey-seoul-tonight-campaign-2026",
         cat: "survey",
