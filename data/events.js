@@ -1,6 +1,6 @@
 /*!
  * 아린아빠 혜택노트 — 목록 데이터
- * 최종 확인일: 2026-12-10 (대한민국 기준) / 무료혜택 75건 · 육아템 18종
+ * 최종 확인일: 2026-12-11 (대한민국 기준) / 무료혜택 62건 · 육아템 18종
  *
  * 원칙
  *  - 참가비·제품비·배송비를 신청자가 부담하지 않는 항목만 담습니다.
@@ -14,7 +14,7 @@
   "use strict";
 
   var DATA = {
-    updatedAt: "2026-12-10",
+    updatedAt: "2026-12-11",
 
     categories: [
       { id: "all", label: "전체" },
@@ -350,57 +350,6 @@
         tip: "누리집 본문이 늦게 그려져 첫 화면이 비어 보일 수 있습니다. 항목 중 '응답 속도'와 '모바일 접근성'이 따로 있어 휴대폰으로 참여하면 그대로 답하기 좋습니다."
       },
 {
-        id: "survey-pocheon-top10-news",
-        cat: "survey",
-        title: "2026년 포천시 10대 뉴스 선정 및 시민 의견 수렴 설문조사",
-        host: "포천시",
-        benefit: "CU 모바일상품권 1만원 100명 + 포천시 캐릭터 키링 20명 추첨",
-        condition: "10대 뉴스 후보 18건 중 3개 선택과 시민 의견 작성 후 연령·거주지·휴대전화 입력. 네이버폼이 로그인 없이 열립니다(약 5분)",
-        deadline: "2026-12-10T23:30",
-        announce: "2026-12-14 (개별 연락·발송)",
-        url: "https://form.naver.com/response/JeNoRB6NWod",
-        urlLabel: "설문 참여",
-        source: "포천시 설문 폼 직접 확인 · 2026-12-08",
-        checked: "2026-12-08",
-        verified: true,
-        posted: "2026-12-08",
-        tip: "6번 '알게 된 경로'는 7개 중 정확히 3개를 골라야 넘어갑니다. 9번 의견을 150자 이상 쓰면 키링 20명 추첨에 함께 들어갑니다(당첨 인원이 적어 경쟁이 셉니다)."
-      },
-{
-        id: "survey-keiti-homepage-2026",
-        cat: "survey",
-        title: "2026년 한국환경산업기술원 홈페이지 사용자 만족도 조사",
-        host: "한국환경산업기술원",
-        benefit: "샴푸+클렌징바 세트 160명 추첨",
-        condition: "누구나 참여 가능한 구글폼 8페이지 설문(약 6분) 후 인적사항 입력. 로그인·본인인증 없음",
-        deadline: "2026-12-10",
-        announce: "공고 참고 (당첨자 개별 발송)",
-        url: "https://docs.google.com/forms/d/e/1FAIpQLScBc-RLUVVxFAZGqHG4j0mhwkf5S2mqt_Rfpha9KyCdDxMiCA/viewform",
-        urlLabel: "설문 참여",
-        source: "한국환경산업기술원 구글폼 표지 직접 확인 · 경품·마감은 공유 자료(모아픽) 기준",
-        checked: "2026-12-08",
-        verified: false,
-        posted: "2026-12-08",
-        tip: "표지에서 '다음'을 누르면 문항이 시작됩니다. 경품이 실물 세트라 당첨 시 받을 주소를 정확히 적어 두세요."
-      },
-{
-        id: "survey-kgonggam-homepage",
-        cat: "survey",
-        title: "2026 K-공감 누리집 만족도 조사",
-        host: "문화체육관광부 정책주간지 K-공감",
-        benefit: "배달의민족 3만원 상당 10명 포함 총 180명 추첨",
-        condition: "K-공감 누리집(gonggam.korea.kr)을 둘러본 뒤 만족도 조사 응답. 네이버폼이 로그인 없이 열리며 이름·연락처만 입력",
-        deadline: "2026-12-10",
-        announce: "2026-12-16 (개별 지급)",
-        url: "https://form.naver.com/response/JHhdZ41OxC8",
-        urlLabel: "설문 참여",
-        source: "K-공감 누리집 팝업·네이버폼 직접 확인 · 2026-12-07 응모 완료",
-        checked: "2026-12-07",
-        verified: true,
-        posted: "2026-12-07",
-        tip: "누리집 메인 팝업의 '2026 K-공감 이벤트' 배너가 이 폼으로 연결됩니다. 성별·연령·방문 횟수·알게 된 경로와 만족도 5문항, 자유 의견으로 3분쯤 걸립니다."
-      },
-{
         id: "survey-moef-policy-mvp",
         cat: "survey",
         title: "2026년 재정경제부 정책 MVP 선정 국민투표",
@@ -535,57 +484,6 @@
         verified: true,
         posted: "2026-12-07",
         tip: "모집 10명에 신청 32명. 전복 손질 장면과 실제 조리·시식 컷이 필수이고, 본문에 전복 가격은 적으면 안 됩니다."
-      },
-{
-        id: "survey-kocea-workwear",
-        cat: "survey",
-        title: "(대국민) 건설현장 워크웨어(작업복) 이미지 및 선호도 설문조사",
-        host: "한국건설기술인협회",
-        benefit: "커피 기프티콘 등 소정의 상품 (추첨, 인원은 공고 미기재)",
-        condition: "누구나 참여 가능한 구글폼 설문(약 10분). 건설산업 종사 경험이 없어도 '종사한 경험이 없다' 선택지로 응답 가능. 로그인·본인인증 없음",
-        deadline: "2026-12-10",
-        announce: "별도 공지 없음 (당첨자 개별 연락)",
-        url: "https://docs.google.com/forms/d/e/1FAIpQLSflLZvX-zXHQs82d3N-oK6VuMgBxwcaDO9LFK77fenVpWHbWA/viewform",
-        urlLabel: "설문 참여",
-        source: "한국건설기술인협회 구글폼 직접 확인 · 2026-12-07 응모 완료",
-        checked: "2026-12-07",
-        verified: true,
-        posted: "2026-12-07",
-        tip: "여기서 '작업복'은 회사 지급 여부와 무관하게 건설현장 업무용 상·하의를 뜻합니다. 답변은 국민 참여 워크웨어 디자인 공모전에 반영됩니다."
-      },
-{
-        id: "delivery-zaps-roach",
-        cat: "delivery",
-        title: "[잡스] 바퀴살충제 캐치맨 잡스 울트라에어로솔 78차 배송형 체험단",
-        host: "잡스 Zaps (택배의여왕)",
-        benefit: "캐치맨 잡스 울트라에어로솔 500ml 1개 (제품 무료·배송비 0원)",
-        condition: "택배의여왕 로그인 후 신청. 선정 시 네이버 블로그 리뷰(사진 15장·영상 1개·800자 이상·지정 키워드·구매링크·스폰서 배너) 필수",
-        deadline: "2026-12-10",
-        announce: "2026-12-11 (발표 후 12/12~12/26 리뷰)",
-        url: "https://tqueens.net/taste/1670726",
-        urlLabel: "캠페인 보기",
-        source: "택배의여왕 캠페인 페이지 확인(2026-12-06 신청 완료)",
-        checked: "2026-12-06",
-        verified: true,
-        posted: "2026-12-06",
-        tip: "신청 83명 / 10명 모집. 살충 대롱 장착 컷과 싱크대 하부·세탁기 옆 등 틈새에 분사하는 연출 컷이 필수입니다."
-      },
-{
-        id: "delivery-rejuvenil-avapaha",
-        cat: "delivery",
-        title: "[리쥬베닐] 아바파하 샴페인 미스트앰플 82차 배송형 체험단",
-        host: "리쥬베닐 (택배의여왕)",
-        benefit: "아바파하 샴페인 미스트앰플 1개 (제품 무료·배송비 0원)",
-        condition: "택배의여왕 로그인 후 신청. 선정 시 네이버 블로그 리뷰(사진 15장·영상 1개·800자 이상·사용 전/후 컷·지정 키워드) 필수",
-        deadline: "2026-12-10",
-        announce: "2026-12-11 (발표 후 12/12~12/26 리뷰)",
-        url: "https://tqueens.net/taste/1671638",
-        urlLabel: "캠페인 보기",
-        source: "택배의여왕 캠페인 페이지 확인(2026-12-06 신청 완료)",
-        checked: "2026-12-06",
-        verified: true,
-        posted: "2026-12-06",
-        tip: "신청 75명 / 10명 모집으로 이번 주 가장 경쟁이 낮았던 배송형입니다. 세안 후·메이크업 전 사용 장면을 찍어야 합니다."
       },
 {
         id: "delivery-deremaline-ampoule",
@@ -759,23 +657,6 @@
         tip: "지역 제한 없이 참여할 수 있고 성별·연령·도시철도 이용 빈도만 물어봅니다. 마지막에 '저장' 버튼까지 눌러야 응답이 접수됩니다."
       },
 {
-        id: "survey-kyobo-juvenile-support",
-        cat: "survey",
-        title: "법무부 소년보호기관 인식개선 OX 퀴즈·응원 메시지 이벤트",
-        host: "교보교육재단",
-        benefit: "모바일 커피 상품권 1만원 (300명 추첨)",
-        condition: "이벤트 페이지에서 OX 퀴즈 7문항 → 교직원 응원 메시지(100자 내외) → 연락처 입력. 로그인 없음. 0원",
-        deadline: "2026-12-10",
-        announce: "2026-12-15",
-        url: "https://www.kbedu.or.kr/event/2026/juvenile-support/index.html",
-        urlLabel: "퀴즈 참여",
-        source: "교보교육재단 이벤트 페이지 직접 확인 · 2026-12-04 제출 완료",
-        checked: "2026-12-04",
-        verified: true,
-        posted: "2026-12-04",
-        tip: "정답과 상관없이 7문제를 풀면 다음 단계가 열립니다. 마지막 응원 메시지까지 작성해야 정상 응모로 인정되니 문장 하나를 준비해 두세요. 300명 추첨입니다."
-      },
-{
         id: "survey-gknu-medical-quiz",
         cat: "survey",
         title: "국립경국대학교 의과대학 신설 기념 빈칸 퀴즈",
@@ -859,23 +740,6 @@
         verified: true,
         posted: "2026-12-03",
         tip: "개선 의견 주관식이 필수라 두세 문장을 적어야 제출됩니다. 이벤트 페이지의 '설문조사 참여하기' 버튼을 눌러도 같은 폼이 열립니다."
-      },
-{
-        id: "survey-seoulgrandpark-2026",
-        cat: "survey",
-        title: "2026 서울대공원 SNS 연말 결산 만족도 조사",
-        host: "서울대공원",
-        benefit: "배달의민족 1만원 모바일 상품권 (수량·발표일 미확인)",
-        condition: "서울대공원 이벤트 안내에 따라 만족도 조사 응답. 0원",
-        deadline: "2026-12-10",
-        announce: "확인 필요",
-        url: "https://moadeuk.com/giveaways/auto-allcon-294f6f7818f93275",
-        urlLabel: "안내 보기",
-        source: "모아득 정리(11/26 확인) · 공원 누리집 원문은 응모 전 재확인 필요",
-        checked: "2026-11-26",
-        verified: false,
-        posted: "2026-11-26",
-        tip: "SNS 채널을 통해 안내되는 조사라, 응모 전 서울대공원 누리집과 SNS에서 참여 방식(팔로우·댓글 필요 여부)을 확인하세요."
       },
 {
         id: "survey-pps-stats",
@@ -1050,91 +914,6 @@
         verified: true,
         posted: "2026-12-05",
         tip: "북항을 가 본 적이 없으면 '이번 설문을 통해 처음 알게 되었다'를 고르면 방문 관련 문항이 건너뛰어집니다. 경험 문항 표는 '몰랐음'으로 답하면 됩니다."
-      },
-{
-        id: "delivery-rugholic-blanket",
-        cat: "delivery",
-        title: "[러그홀릭] 담요 0차 배송형 체험단",
-        host: "러그홀릭 (택배의여왕)",
-        benefit: "소파무릎담요 겨울 어린이 블랭킷 100x150cm 그린 (16,900원 상당) · 10명",
-        condition: "택배의여왕 로그인 후 신청. 선정 시 네이버 블로그 리뷰(사진 15장·영상 1개·800자 이상·지정 키워드·배너·구매 링크) 필수",
-        deadline: "2026-12-10",
-        announce: "2026-12-11 발표 (12/12~12/26 리뷰)",
-        url: "https://tqueens.net/taste/1684703",
-        urlLabel: "캠페인 보기",
-        source: "택배의여왕 캠페인 페이지 직접 확인 · 2026-12-05 신청 완료",
-        checked: "2026-12-05",
-        verified: true,
-        posted: "2026-12-05",
-        tip: "신청 시점 187명 신청 / 10명 선정이었습니다. 아이와 함께 쓰는 100x150cm 무릎담요 겨울 어린이 블랭킷입니다."
-      },
-{
-        id: "delivery-rejuvenil-hohoba",
-        cat: "delivery",
-        title: "[리쥬베닐] 파이토베리어 호호바EGF크림 80차 배송형 체험단",
-        host: "리쥬베닐 (택배의여왕)",
-        benefit: "파이토베리어 호호바EGF크림 1개 (제품 무료·배송비 0원) · 10명",
-        condition: "택배의여왕 로그인 후 신청. 선정 시 네이버 블로그 리뷰(사진 15장·영상 1개·사용 전후 컷·지정 키워드·배너·구매 링크) 필수",
-        deadline: "2026-12-10",
-        announce: "2026-12-11 발표 (12/12~12/26 리뷰)",
-        url: "https://tqueens.net/taste/1671634",
-        urlLabel: "캠페인 보기",
-        source: "택배의여왕 캠페인 페이지 직접 확인 · 2026-12-05 신청 완료",
-        checked: "2026-12-05",
-        verified: true,
-        posted: "2026-12-05",
-        tip: "신청 시점 75명 신청 / 10명 선정으로 이번 회차 배송형 중 경쟁률이 가장 낮았습니다. 세안 후 맨 얼굴과 사용 직후 피부결 사진이 필수입니다."
-      },
-{
-        id: "delivery-rejuvenil-pdrn",
-        cat: "delivery",
-        title: "[리쥬베닐] 리페어 PDRN 1500 재생크림 81차 배송형 체험단",
-        host: "리쥬베닐 (택배의여왕)",
-        benefit: "리페어 PDRN 1500 재생크림 1개 (제품 무료·배송비 0원) · 10명",
-        condition: "택배의여왕 로그인 후 신청. 선정 시 네이버 블로그 리뷰(사진 15장·영상 1개·사용 전후 컷·지정 키워드·배너·구매 링크) 필수",
-        deadline: "2026-12-10",
-        announce: "2026-12-11 발표 (12/12~12/26 리뷰)",
-        url: "https://tqueens.net/taste/1671636",
-        urlLabel: "캠페인 보기",
-        source: "택배의여왕 캠페인 페이지 직접 확인 · 2026-12-05 신청 완료",
-        checked: "2026-12-05",
-        verified: true,
-        posted: "2026-12-05",
-        tip: "신청 시점 41명 신청 / 10명 선정이었습니다. 미백·주름 이중 기능성 크림이고 사용 전후 컷이 필수입니다."
-      },
-{
-        id: "delivery-rarebunny-alarm",
-        cat: "delivery",
-        title: "[레어버니] 호신용 경보기 0차 배송형 체험단",
-        host: "레어버니 (택배의여왕)",
-        benefit: "호신용 경보기 휴대용 핫핑크 (17,000원 상당) · 10명",
-        condition: "택배의여왕 로그인 후 신청. 선정 시 네이버 블로그 리뷰(사진 15장·영상 1개·800자 이상·지정 키워드·배너·구매 링크) 필수",
-        deadline: "2026-12-10",
-        announce: "2026-12-11 발표 (12/12~12/26 리뷰)",
-        url: "https://tqueens.net/taste/1683761",
-        urlLabel: "캠페인 보기",
-        source: "택배의여왕 캠페인 페이지 직접 확인 · 2026-12-05 신청 완료",
-        checked: "2026-12-05",
-        verified: true,
-        posted: "2026-12-05",
-        tip: "신청 시점 119명 신청 / 10명 선정이었습니다. 휴대폰 고리에 다는 휴대용 경보기이고 색상은 핫핑크입니다."
-      },
-{
-        id: "delivery-happysunflower-bread",
-        cat: "delivery",
-        title: "[해바라기식품] 부산황금복돼지빵 38차 배송형 체험단",
-        host: "해바라기식품 (택배의여왕)",
-        benefit: "부산황금복돼지빵 1박스(6개입) (제품 무료·배송비 0원) · 30명",
-        condition: "택배의여왕 로그인 후 신청. 선정 시 네이버 블로그 리뷰(사진 15장·영상 1개·지정 키워드·배너·구매 링크) 필수",
-        deadline: "2026-12-10",
-        announce: "2026-12-11 발표 (12/12~12/26 리뷰)",
-        url: "https://tqueens.net/taste/1671792",
-        urlLabel: "캠페인 보기",
-        source: "택배의여왕 캠페인 페이지 직접 확인 · 2026-12-05 신청 완료",
-        checked: "2026-12-05",
-        verified: true,
-        posted: "2026-12-05",
-        tip: "신청 시점 173명 신청 / 30명 선정으로 선정 인원이 많습니다. 계피 앙금과 호두가 든 돼지 모양 빵이고 제주 지역은 배송 불가입니다."
       },
 {
         id: "delivery-gojip-sagol-gomtang",

@@ -317,9 +317,9 @@ else:
     t('카테고리 합 = 전체', survey.length + baby.length + del.length + con.length === all.length);
 
     // 검색 점검용 표본은 현재 목록에 있는 배송형 상품 키워드로 잡는다(온밥 떡갈비는 12-02 마감 만료).
-    // 표본 교체(2026-12-07): 마크제트 그립톡이 마감돼 목록에서 빠져 '워크웨어'로 대체
-    var q1 = A.filterAndSort(D.events, { now: now, query: '워크웨어' });
-    t('검색 "워크웨어" 1건', q1.length === 1 && q1[0].id === 'survey-kocea-workwear', 'n=' + q1.length);
+    // 표본 교체(2026-12-11): 워크웨어 설문이 12-10 마감으로 빠져 '지방시대'(12-20 마감)로 대체
+    var q1 = A.filterAndSort(D.events, { now: now, query: '지방시대' });
+    t('검색 "지방시대" 1건', q1.length === 1 && q1[0].id === 'survey-jibang-sidae-opinion-2026', 'n=' + q1.length);
     var q2 = A.filterAndSort(D.events, { now: now, query: '네이버페이' });
     t('검색 "네이버페이" 결과 존재', q2.length >= 1, 'n=' + q2.length);
     var q3 = A.filterAndSort(D.events, { now: now, query: '없는키워드zz' });
