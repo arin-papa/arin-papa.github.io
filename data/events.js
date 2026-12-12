@@ -1,6 +1,6 @@
 /*!
  * 아린아빠 혜택노트 — 목록 데이터
- * 최종 확인일: 2026-12-11 (대한민국 기준) / 무료혜택 68건 · 육아템 18종
+ * 최종 확인일: 2026-12-12 (대한민국 기준) / 무료혜택 66건 · 육아템 18종
  *
  * 원칙
  *  - 참가비·제품비·배송비를 신청자가 부담하지 않는 항목만 담습니다.
@@ -14,7 +14,7 @@
   "use strict";
 
   var DATA = {
-    updatedAt: "2026-12-11",
+    updatedAt: "2026-12-12",
 
     categories: [
       { id: "all", label: "전체" },
@@ -25,6 +25,74 @@
     ],
 
     events: [
+{
+        id: "survey-stop-homepage-2026",
+        cat: "survey",
+        title: "2026년 한국여성인권진흥원 홈페이지 이용자 만족도 조사",
+        host: "한국여성인권진흥원",
+        benefit: "참여자 추첨 소정의 상품 (공고에 종류·인원·금액 미기재)",
+        condition: "진흥원 누리집 메인 팝업의 설문 배너로 들어가 만족도 13문항 응답 후 휴대전화·개인정보 동의. 로그인 없음(약 3분)",
+        deadline: "2026-12-12",
+        announce: "공고에 없음 (당첨자 개별 지급)",
+        url: "https://www.stop.or.kr/home/kor/M543401227/research/survey/view.do?idx=cb00d1a0008a85e71a41b8741facbffec54bc2d98bf17189f861b8b905a0e526",
+        urlLabel: "설문 참여",
+        source: "진흥원 메인 팝업·설문 페이지 직접 확인 · 2026-12-08 응모 완료",
+        checked: "2026-12-12",
+        verified: true,
+        posted: "2026-12-08",
+        tip: "누리집 본문이 늦게 그려져 첫 화면이 비어 보일 수 있습니다. 항목 중 '응답 속도'와 '모바일 접근성'이 따로 있어 휴대폰으로 참여하면 그대로 답하기 좋습니다. 오늘(12월 12일) 마감입니다."
+      },
+{
+        id: "quiz-seocho-stat-2026-12",
+        cat: "survey",
+        title: "2026년 12월호 서초구 통계 OX 퀴즈",
+        host: "서초구 · 서초여성가족플라자 잠원센터",
+        benefit: "커피 기프티콘 추첨(당첨 인원 공고 미기재)",
+        condition: "0원. 네이버폼 2문항 O/X(12월호 '서초 여성의 경력' 카드뉴스). 정답은 1번 O·2번 X이며 로그인 없이 제출됩니다",
+        deadline: "2026-12-19",
+        announce: "12월 4주차 카드뉴스",
+        url: "https://form.naver.com/response/85YnVNpouhk",
+        urlLabel: "퀴즈 응모",
+        source: "서초구 소식지 12월호 서초통계 카드뉴스 '서초 여성의 경력, 새로운 가능성을 말하다' · 네이버폼 원문 확인 · 2026-12-12 응모 완료",
+        checked: "2026-12-12",
+        verified: true,
+        posted: "2026-12-12",
+        tip: "답은 카드뉴스에 그대로 있습니다. '경력보유 여성'은 육아·가사·돌봄 경험의 가치도 인정하는 표현이라 O, 일을 그만둔 1순위는 가족 돌봄 부담(60.2%)이라 '근로환경'을 고른 2번은 X입니다. 연말 일정으로 12월 19일 0시 조기 마감될 수 있습니다."
+      },
+{
+        id: "quiz-mediastat-ox-2026-12",
+        cat: "survey",
+        title: "방송통계포털 12월 방송통계 OX 퀴즈",
+        host: "방송미디어통신위원회 방송통계포털",
+        benefit: "상품권 3만원·치킨·커피 등 총 204명 추첨(정리 사이트 표기, 공식 페이지에는 경품 문구 없음)",
+        condition: "0원. OX 1문항(2024년 방송 프로그램 수출액이 수입액보다 많은지)에 답하고 이름·연락처만 남기면 됩니다. 로그인 없음",
+        deadline: "2026-12-21",
+        announce: "2026-12-23",
+        url: "https://www.mediastat.or.kr/kor/event/EventPage.html",
+        urlLabel: "퀴즈 응모",
+        source: "방송통계포털 이벤트 페이지(2026-12-01~12-21) · 2025년 방송산업 실태조사 보도자료로 수출 6억 1,158만 달러·수입 7,418만 달러 확인 · 2026-12-12 응모 완료",
+        checked: "2026-12-12",
+        verified: true,
+        posted: "2026-12-12",
+        tip: "정답은 O입니다. 2024년 방송프로그램 수출 6억 1,158만 달러, 수입 7,418만 달러로 수출이 약 8배입니다. 힌트는 통계시각화 > 대시보드 > 방송사 수출입 총괄에서 볼 수 있습니다."
+      },
+{
+        id: "survey-krc-farmland-bank-2026",
+        cat: "survey",
+        title: "2026년 농지은행 인지도 및 홍보 만족도 조사",
+        host: "한국농어촌공사",
+        benefit: "모바일 쿠폰 1만원 이내 300명 추첨",
+        condition: "0원. 네이버폼 2페이지(인지도·알고 있는 사업·홍보물 노출 경로·홍보물 만족도·매체 선호·인적사항). 농지은행을 몰라도 '전혀 알지 못했다'로 끝까지 응답되고 로그인 없이 제출됩니다",
+        deadline: "2026-12-13",
+        announce: "2026-12-18",
+        url: "https://form.naver.com/response/7vukTIu6qqA",
+        urlLabel: "설문 참여",
+        source: "한국농어촌공사 농지은행 이벤트 공지 · 네이버폼 원문 확인 · 2026-12-12 응모 완료",
+        checked: "2026-12-12",
+        verified: true,
+        posted: "2026-12-12",
+        tip: "인지도에서 '전혀 알지 못했다'를 골라도, 2페이지에 제시된 홍보물 이미지·영상을 보며 만족도를 답하면 됩니다. 자유 의견은 100자 제한이고 마감은 12월 13일입니다."
+      },
 {
         id: "survey-sahak-pension-pr-2026",
         cat: "survey",
@@ -143,23 +211,6 @@
         verified: true,
         posted: "2026-12-11",
         tip: "cda.or.kr 자료실(발간자료·행사자료·교육자료)을 먼저 둘러보면 답하기 쉽습니다. 경품은 설문을 마친 50명 추첨이며 경품 수령용 이름·휴대폰 번호만 받습니다. 마감 12월 16일."
-      },
-{
-        id: "survey-kimst-insight-4q-2026",
-        cat: "survey",
-        title: "2026년 <KIMST INSIGHT> 4차 만족도 조사",
-        host: "해양수산과학기술진흥원(KIMST)",
-        benefit: "커피 기프티콘 1만원 상당 200명 추첨",
-        condition: "0원. 네이버폼 5문항(객관식 4 + 희망 주제 1). 로그인 없이 제출되며, 설문을 게재한 12월호 전문가 칼럼을 읽고 답하는 4지선다 퀴즈가 1문항 포함",
-        deadline: "2026-12-11",
-        announce: "2026-12-15",
-        url: "https://form.naver.com/response/KW7mvLRJEp2",
-        urlLabel: "설문 참여",
-        source: "KIMST INSIGHT 12월호(정책기술동향자료 게시판) PDF·네이버폼 원문 확인 · 2026-12-10 응모 완료",
-        checked: "2026-12-10",
-        verified: true,
-        posted: "2026-12-10",
-        tip: "kimst.re.kr 자료집 > 정책기술동향자료에서 12월호 PDF를 받아 보면 됩니다. 캐나다 MAPLE 전문가 그룹 칼럼(해양 PFAS 오염)과 2027년 희망 주제를 묻고, 마감은 12월 11일 18시입니다."
       },
 {
         id: "survey-jibang-sidae-opinion-2026",
@@ -434,40 +485,6 @@
         tip: "포털의 개별 기능(데이터 신청, 활용 연구, 지도로 보는 통계 등) 이용 경험을 전제로 묻고 '이용 안 함' 선택지가 없습니다. 그 기능들을 써 본 분에게 맞는 설문입니다."
       },
 {
-        id: "survey-stop-homepage-2026",
-        cat: "survey",
-        title: "2026년 한국여성인권진흥원 홈페이지 이용자 만족도 조사",
-        host: "한국여성인권진흥원",
-        benefit: "참여자 추첨 소정의 상품 (공고에 종류·인원·금액 미기재)",
-        condition: "진흥원 누리집 메인 팝업의 설문 배너로 들어가 만족도 13문항 응답 후 휴대전화·개인정보 동의. 로그인 없음(약 3분)",
-        deadline: "2026-12-12",
-        announce: "공고에 없음 (당첨자 개별 지급)",
-        url: "https://www.stop.or.kr/home/kor/M543401227/research/survey/view.do?idx=cb00d1a0008a85e71a41b8741facbffec54bc2d98bf17189f861b8b905a0e526",
-        urlLabel: "설문 참여",
-        source: "진흥원 메인 팝업·설문 페이지 직접 확인 · 2026-12-08 응모 완료",
-        checked: "2026-12-08",
-        verified: true,
-        posted: "2026-12-08",
-        tip: "누리집 본문이 늦게 그려져 첫 화면이 비어 보일 수 있습니다. 항목 중 '응답 속도'와 '모바일 접근성'이 따로 있어 휴대폰으로 참여하면 그대로 답하기 좋습니다."
-      },
-{
-        id: "survey-moef-policy-mvp",
-        cat: "survey",
-        title: "2026년 재정경제부 정책 MVP 선정 국민투표",
-        host: "재정경제부",
-        benefit: "2만원 상당 모바일 기프티콘 100명 추첨",
-        condition: "정책과제 5개·지원과제 2개를 골라 투표. 로그인 없이 이름·휴대전화만 입력(약 2분)",
-        deadline: "2026-12-11",
-        announce: "2026-12-18 (개별 지급)",
-        url: "https://finance.opentest.kr/",
-        urlLabel: "투표 참여",
-        source: "재정경제부 이벤트 페이지 직접 확인 · 2026-12-07 응모 완료",
-        checked: "2026-12-07",
-        verified: true,
-        posted: "2026-12-07",
-        tip: "정책과제는 정확히 5개, 지원과제는 2개를 골라야 '투표 완료'가 열립니다. 각 항목의 '상세보기'로 사업 설명을 볼 수 있고 SNS 공유는 의무가 아닙니다."
-      },
-{
         id: "survey-incheon-airport-esg",
         cat: "survey",
         title: "2026년 인천공항 ESG경영 국민제안 공모",
@@ -483,23 +500,6 @@
         verified: true,
         posted: "2026-12-07",
         tip: "분야를 고르고 제안명·제안 내용·기대효과를 적으면 끝입니다. 우수 아이디어는 별도 심사해 3만원 상당을 더 주고, 참여자 300명에게는 1만원권을 추첨 지급합니다."
-      },
-{
-        id: "survey-lti-website-2026-h2",
-        cat: "survey",
-        title: "2026년 하반기 한국문학번역원 대표 웹사이트 이용자 만족도 조사",
-        host: "한국문학번역원",
-        benefit: "배달의민족 상품권 1만원 (50명 추첨)",
-        condition: "구글폼 설문 응답. 참여 대상 누구나, 로그인·본인인증 없이 이름·휴대전화만 입력",
-        deadline: "2026-12-11",
-        announce: "공고에 발표일 미기재 (당첨자 개별 지급)",
-        url: "https://forms.gle/Cpe4AwimesDYkiww7",
-        urlLabel: "설문 참여",
-        source: "한국문학번역원 공고(1356)·구글폼 직접 확인 · 2026-12-07 응모 완료",
-        checked: "2026-12-07",
-        verified: true,
-        posted: "2026-12-07",
-        tip: "누리집을 처음 방문해도 참여할 수 있습니다. 5점 척도 14문항과 서술형 4문항으로 5분쯤 걸리고, 화면 구성·개선 아이디어를 적으면 됩니다."
       },
 {
         id: "delivery-atipstance-room-spray",
@@ -602,23 +602,6 @@
         verified: true,
         posted: "2026-12-06",
         tip: "신청 108명 / 10명 모집. 올리브영에서 정가 5만 원 제품을 30% 할인가에 살 수 있다는 안내를 본문에 넣는 것이 필수 조건입니다."
-      },
-{
-        id: "survey-tongyeong-seafood",
-        cat: "survey",
-        title: "통영 대표 명품 수산물 선정 설문조사",
-        host: "통영시",
-        benefit: "스타벅스 5,000원 교환권 100명",
-        condition: "0원. 수산물 구매 습관 + 대표 품목 선택. 네이버폼, 로그인 없음(약 3분)",
-        deadline: "2026-12-11",
-        announce: "2026-12-23 (통영시 누리집·개별 문자)",
-        url: "https://form.naver.com/response/JNGZ0eABOxH",
-        urlLabel: "설문 참여",
-        source: "네이버폼 직접 확인 · 2026-12-05 제출 완료",
-        checked: "2026-12-05",
-        verified: true,
-        posted: "2026-12-05",
-        tip: "공고상 마감은 12월 10일이지만 폼은 12월 11일 09:00에 닫힙니다. 품목은 최대 3개까지 고를 수 있습니다."
       },
 {
         id: "survey-gov-modu-card",
@@ -1083,23 +1066,6 @@
         verified: true,
         posted: "2026-12-08",
         tip: "신청 시점 9명 신청 / 25명 선정이었습니다. 한 스푼 얹는 플레이팅 컷과 영상이 필수입니다."
-      },
-{
-        id: "quiz-icsafety-safety-words",
-        cat: "survey",
-        title: "2026 안전보건웹페이지 두 번째 이벤트 — 숨은 안전보건 낱말찾기",
-        host: "인천노동권익센터 산업안전팀",
-        benefit: "배달의민족 1만원권 (125명 추첨)",
-        condition: "퍼즐에서 안전보건 낱말 4개(근로자·안전보건교육·위험성평가·보호구)를 찾아 네이버폼에 적고 이름·연락처·동의 제출. 로그인 없음",
-        deadline: "2026-12-11T23:30",
-        announce: "12월 셋째 주 (icsafety.or.kr 공지사항 게시)",
-        url: "https://form.naver.com/response/C12N5pv94qW",
-        urlLabel: "퀴즈 참여",
-        source: "인천노동권익센터 산업안전팀 공지(uid=300) 직접 확인 · 2026-12-08 응모 완료",
-        checked: "2026-12-08",
-        verified: true,
-        posted: "2026-12-08",
-        tip: "힌트 문구가 산업안전보건법 조항을 그대로 인용해 정답을 알려 줍니다. 1인 1회만 인정되고 네이버폼 제출만 참여로 인정됩니다."
       },
 {
         id: "survey-seoul-youth-gwangjin-2027",
